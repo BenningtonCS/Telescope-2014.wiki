@@ -1,3 +1,6 @@
+Info on NooElec R820T [here](http://www.nooelec.com/store/software-defined-radio/sdr-receivers/tv28tv2-sdr-dvb-t-usb-stick-set.html#.UwQTqnlS1dk).
+
+
 ### Sample Output from SRTN when the USB Antenna is not Plugged in
 
 ![](http://i.imgur.com/t7xdvGQ.png)

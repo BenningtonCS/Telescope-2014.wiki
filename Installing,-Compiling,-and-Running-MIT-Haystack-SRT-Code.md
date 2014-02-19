@@ -1,5 +1,14 @@
 **Note that these instructions were written for Ubuntu 12.10**
 
+```shell
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 12.10
+Release:	12.10
+Codename:	quantal
+```
+
 
 
 
@@ -26,6 +35,16 @@ To create a new directory, move the gzipped tarball into it, and then unzip it, 
 You are now in the directory housing the SRT codebase. To see what exists in the directory, simply use the command `ls`.
 
 At this point if you try to compile the code, it will fail, as we saw in class.
+
+#### Breaking down the above commands
+
+* `ls` will list all the files in the directory you are in
+* `cd` allows you to change directories (folder) eg. `cd Downloads` will put you in the downloads directory
+* `mv` moves a file from one directory (folder) to another
+* `mkdir` creates a new directory (folder)
+* `tar -xzvf` a command to un-gzip and un-tar a file (decompress)
+
+For more information on any command, in the terminal window, `man [command]` will display the manual for the given command. Additionally, here's a [cheat sheet](http://4.bp.blogspot.com/_RjggmC4P4b0/S87StPOX5hI/AAAAAAAAAko/vXnyG4-5WFc/s1600/fwunixref1.png) of commonly used UNIX commands.
 
 ### Adding the Library Dependencies
 

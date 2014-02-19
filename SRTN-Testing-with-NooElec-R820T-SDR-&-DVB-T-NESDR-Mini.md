@@ -4,6 +4,7 @@ Additional information which seems useful for Linux integration can be found [he
 
 Another potentially useful [source](http://superkuh.com/rtlsdr.html).
 
+[More](http://ubuntuforums.org/showthread.php?t=2078342)
 
 
 

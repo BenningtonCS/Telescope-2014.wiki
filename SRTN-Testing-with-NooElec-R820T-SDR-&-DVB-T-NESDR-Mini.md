@@ -13,6 +13,10 @@ http://git.linuxtv.org/media_build.git
 
 http://www.linuxtv.org/wiki/index.php/RealTek_RTL2832U#Drivers
 
+#### Editing the frequency range in SRTN program
+
+The program defaults to around 1420.406 MHz, and for no good reason won't let you assign an arbitrary frequency too far off from that. After looking at the source briefly, I believe if you change the FREQUENCY fields in the `srt.cat` file, the frequency range will change. It definitely changes the displayed frequency on the GUI and on PS images made, but it is still unclear if it changes the frequency it is receiving behind the scenes, as the 'noise' pattern in the graph remains similar to the one observed at 1420 MHz (seen in picture below)
+
 
 ### Sample Output from SRTN when the USB Antenna is not Plugged in
 

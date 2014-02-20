@@ -6,7 +6,12 @@ Another potentially useful [source](http://superkuh.com/rtlsdr.html).
 
 [More](http://ubuntuforums.org/showthread.php?t=2078342)
 
+TEMP:
+For the time being, I'm going to just dump links here so I can find them later -- I'll clean this up once (if?) I get it to work or conclude that it can't work..
 
+http://git.linuxtv.org/media_build.git
+
+http://www.linuxtv.org/wiki/index.php/RealTek_RTL2832U#Drivers
 
 
 ### Sample Output from SRTN when the USB Antenna is not Plugged in

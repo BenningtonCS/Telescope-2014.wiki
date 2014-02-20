@@ -42,6 +42,66 @@ recognizes the device as a RTL2838 DVB-T, but cracking it open and looking at th
 I have read some indication that they may be synonymous, but it was something mentioned briefly so may not be accurate.
 
 
+### Test 1
+
+Thusfar, one method seems to show some promise, so I will detail the procedure below so I don't forget it...
+
+From [this website](http://sdr.osmocom.org/trac/wiki/rtl-sdr), the instructions are more or less laid out. First, however, you must get `cmake` if you do not already have it
+
+```shell
+~$ sudo apt-get install cmake
+```
+
+Once this finishes, we can continue with the directions on the site, also listed below.
+
+```shell
+~$ git clone git://git.osmocom.org/rtl-sdr.git
+~$ cd rtl-sdr/
+~/rtl-sdr$ mkdir build
+~/rtl-sdr$ cd build
+~/rtl-sdr/build$ cmake ../
+~/rtl-sdr/build$ make
+~/rtl-sdr/build$ sudo make install
+~/rtl-sdr/build$ sudo ldconfig
+```
+
+This should get all the files you need and compile them. From here, you can
+
+```shell
+~/rtl-sdr/build$ cd src
+```
+
+and you will see the programs it comes with that can be run. Currently I'm looking into `rtl_test`.
+
+#### rtl_test
+
+Running the test:
+
+```shell
+~/rtl-sdr/build/src$ sudo ./rtl_test
+``` 
+
+Currently yields the results:
+
+```shell
+~/rtl-sdr/build/src$ sudo ./rtl_test
+Found 1 device(s):
+  0:  Realtek, RTL2838UHIDIR, SN: 00000001
+
+Using device 0: Generic RTL2832U OEM
+
+Kernel driver is active, or device is claimed by second instance of librtlsdr.
+In the first case, please either detach or blacklist the kernel module
+(dvb_usb_rtl28xxu), or enable automatic detaching at compile time.
+
+usb_claim_interface error -6
+Failed to open rtlsdr device #0.
+
+```
+
+So, we know that the program recognizes and identifies the USB Dongle, but it appears that something is currently accessing it. Later I will try to figure out what this is and see if I can get the test to run successfully.
+
+
 ### Sample Output from SRTN when the USB Antenna is not Plugged in
 
 ![](http://i.imgur.com/t7xdvGQ.png)

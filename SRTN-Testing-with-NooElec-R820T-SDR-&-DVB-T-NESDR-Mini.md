@@ -104,7 +104,14 @@ So, we know that the program recognizes and identifies the USB Dongle, but it ap
 
 ---
 
-After blacklisting what the prompt said to blacklist (dvb_usb_rtl28xxu), and restarting the computer, I ran the `srt_test` script again and got the results:
+After blacklisting what the prompt said to blacklist (dvb_usb_rtl28xxu),
+
+```shell
+$ sudo -i
+$ echo "blacklist dvb_usb_rtl28xxu" > /etc/modprobe.d/librtlsdr-blacklist.conf
+```
+
+and restarting the computer, I ran the `srt_test` script again and got the results:
 
 ```shell
 ~/rtl-sdr/build/src$ sudo ./rtl_test 

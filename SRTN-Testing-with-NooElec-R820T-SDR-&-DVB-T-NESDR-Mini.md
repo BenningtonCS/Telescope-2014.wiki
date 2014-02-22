@@ -134,7 +134,7 @@ Reading samples in async mode...
 Which seems good!! It recognizes the device and seemingly is able to interface with it. Next I will run a test to try and capture data at a certain radio frequency.
 
 
-### Sample Output from SRTN when the USB Antenna is not Plugged in
+### Sample Output from SRTN when the USB Antenna is not Plugged in (simulated data)
 
 ![](http://i.imgur.com/t7xdvGQ.png)
 

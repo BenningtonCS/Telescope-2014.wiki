@@ -1,3 +1,8 @@
+
+
+### Results indicate that using this device will be successful. The below will be edited and improved as additional testing continues.
+
+
 Info on NooElec R820T [here](http://www.nooelec.com/store/software-defined-radio/sdr-receivers/tv28tv2-sdr-dvb-t-usb-stick-set.html#.UwQTqnlS1dk).
 
 Additional information which seems useful for Linux integration can be found [here](http://sdr.osmocom.org/trac/wiki/rtl-sdr). (And a [related page](http://rtlsdr.org/).)

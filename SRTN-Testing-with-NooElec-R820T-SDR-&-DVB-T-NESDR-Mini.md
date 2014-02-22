@@ -139,10 +139,10 @@ Which seems good!! It recognizes the device and seemingly is able to interface w
 ![](http://i.imgur.com/t7xdvGQ.png)
 
 
-### Sample Output from SRTN when the USB Antenna is Plugged in
+### Sample Output from SRTN when the USB Antenna is Plugged in with RF Emission from Microchip MRF89XAM8A
 
-none yet
+![](http://i.imgur.com/FWAkymd.png)
 
-### Sample Output from SRTN when the USB Antenna is not Plugged in with RF Emission from Microchip MRF89XAM8A
+### Sample Output from SRTN when the USB Antenna is just unplugged
 
-none yet
+![](http://i.imgur.com/qD2ZYYw.png)

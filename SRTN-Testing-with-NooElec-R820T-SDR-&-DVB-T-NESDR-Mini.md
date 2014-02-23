@@ -126,6 +126,9 @@ Reading samples in async mode...
 Which seems good!! It recognizes the device and seemingly is able to interface with it. Next I will run a test to try and capture data at a certain radio frequency.
 
 
+### Test with SRTN
+
+As it turn out, the MIT Haystack code utilizes the rtl-srt library as well, so similarities exist between SRTN and the test method described above.
 
 #### Editing the frequency range in SRTN program
 

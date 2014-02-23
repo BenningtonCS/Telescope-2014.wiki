@@ -1,4 +1,3 @@
-
 ### Results indicate that using this device will be successful. The below will be edited and improved as additional testing continues.
 
 
@@ -34,13 +33,8 @@ Bus 002 Device 003: ID 17ef:6018 Lenovo
 Where in this case, it recognizes the device as `Bus 003 Device 002: ID 0bda:2838 Realtek Semiconductor Corp. RTL2838 DVB-T`. While the chipset is a RTL2832U, the product name is RTL2838, which is why it shows up as RTL2838.
 
 
-#### Editing the frequency range in SRTN program
 
-The program defaults to around 1420.406 MHz, and for no good reason won't let you assign an arbitrary frequency too far off from that. After looking at the source briefly, I believe if you change the FREQUENCY fields in the `srt.cat` file, the frequency range will change. It definitely changes the displayed frequency on the GUI and on PS images made, but it is still unclear if it changes the frequency it is receiving behind the scenes, as the 'noise' pattern in the graph remains similar to the one observed at 1420 MHz (seen in picture below)
-
-
-
-### Test 1
+### Test with Osmocom rtl-sdr Library
 
 Thusfar, one method seems to show some promise, so I will detail the procedure below so I don't forget it...
 
@@ -130,6 +124,13 @@ Reading samples in async mode...
 ```
 
 Which seems good!! It recognizes the device and seemingly is able to interface with it. Next I will run a test to try and capture data at a certain radio frequency.
+
+
+
+#### Editing the frequency range in SRTN program
+
+The program defaults to around 1420.406 MHz, and for no good reason won't let you assign an arbitrary frequency too far off from that. After looking at the source briefly, I believe if you change the FREQUENCY fields in the `srt.cat` file, the frequency range will change. It definitely changes the displayed frequency on the GUI and on PS images made, but it is still unclear if it changes the frequency it is receiving behind the scenes, as the 'noise' pattern in the graph remains similar to the one observed at 1420 MHz (seen in picture below)
+
 
 
 ### Sample Output from SRTN when the USB Antenna is not Plugged in (simulated data)

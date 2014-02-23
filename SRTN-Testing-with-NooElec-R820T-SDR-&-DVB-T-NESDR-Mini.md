@@ -1,22 +1,15 @@
 
-
 ### Results indicate that using this device will be successful. The below will be edited and improved as additional testing continues.
 
 
-Info on NooElec R820T [here](http://www.nooelec.com/store/software-defined-radio/sdr-receivers/tv28tv2-sdr-dvb-t-usb-stick-set.html#.UwQTqnlS1dk).
 
-Additional information which seems useful for Linux integration can be found [here](http://sdr.osmocom.org/trac/wiki/rtl-sdr). (And a [related page](http://rtlsdr.org/).)
+#### Useful Resources
 
-Another potentially useful [source](http://superkuh.com/rtlsdr.html).
+NooElec USB R820T [product page](http://www.nooelec.com/store/software-defined-radio/sdr-receivers/tv28tv2-sdr-dvb-t-usb-stick-set.html#.UwQTqnlS1dk)
 
-[More](http://ubuntuforums.org/showthread.php?t=2078342)
+Osmocom [3rd party software](http://sdr.osmocom.org/trac/wiki/rtl-sdr) (uses same rtlsdr lib as SRTN)
 
-TEMP:
-For the time being, I'm going to just dump links here so I can find them later -- I'll clean this up once (if?) I get it to work or conclude that it can't work..
-
-http://git.linuxtv.org/media_build.git
-
-http://www.linuxtv.org/wiki/index.php/RealTek_RTL2832U#Drivers
+RealTek RTL2832U [info](http://www.linuxtv.org/wiki/index.php/RealTek_RTL2832U#Drivers)
 
 #### Editing the frequency range in SRTN program
 

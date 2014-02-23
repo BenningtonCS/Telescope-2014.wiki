@@ -11,13 +11,9 @@ Osmocom [3rd party software](http://sdr.osmocom.org/trac/wiki/rtl-sdr) (uses sam
 
 RealTek RTL2832U [info](http://www.linuxtv.org/wiki/index.php/RealTek_RTL2832U#Drivers)
 
-#### Editing the frequency range in SRTN program
-
-The program defaults to around 1420.406 MHz, and for no good reason won't let you assign an arbitrary frequency too far off from that. After looking at the source briefly, I believe if you change the FREQUENCY fields in the `srt.cat` file, the frequency range will change. It definitely changes the displayed frequency on the GUI and on PS images made, but it is still unclear if it changes the frequency it is receiving behind the scenes, as the 'noise' pattern in the graph remains similar to the one observed at 1420 MHz (seen in picture below)
-
 #### Dongle Recognition
 
-As a note:
+When the USB is plugged in, using the `lsusb` command should reveal the device:
 
 ```shell
 ~$ lsusb
@@ -35,9 +31,13 @@ Bus 001 Device 005: ID 8087:07da Intel Corp.
 Bus 002 Device 003: ID 17ef:6018 Lenovo 
 ```
 
-recognizes the device as a RTL2838 DVB-T, but cracking it open and looking at the chip, it is actually a RTL2832U.
+Where in this case, it recognizes the device as `Bus 003 Device 002: ID 0bda:2838 Realtek Semiconductor Corp. RTL2838 DVB-T`. While the chipset is a RTL2832U, the product name is RTL2838, which is why it shows up as RTL2838.
 
-I have read some indication that they may be synonymous, but it was something mentioned briefly so may not be accurate.
+
+#### Editing the frequency range in SRTN program
+
+The program defaults to around 1420.406 MHz, and for no good reason won't let you assign an arbitrary frequency too far off from that. After looking at the source briefly, I believe if you change the FREQUENCY fields in the `srt.cat` file, the frequency range will change. It definitely changes the displayed frequency on the GUI and on PS images made, but it is still unclear if it changes the frequency it is receiving behind the scenes, as the 'noise' pattern in the graph remains similar to the one observed at 1420 MHz (seen in picture below)
+
 
 
 ### Test 1

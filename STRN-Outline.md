@@ -1,5 +1,78 @@
 Below is an outline of the files currently in the SRTN project with brief descriptions of functionality, as well as listing the functions which each file contains. This is intended as a means of organizing the code and making its functionality more visible, and is not the final version of the document. As change and updates to the source occur, changes to this list may occur as well.
 
+
+***
+***
+
+### GUI Interface
+
+The GUI has buttons along the top. Below describes the functionality of these buttons.
+
+--
+#### clear
+
+Clears the current time integral and data, starts back at zero.
+
+--
+#### stow
+
+Indicates whether the antenna is stowed or not.
+
+--
+#### azel
+
+Allows you to set the az el coordinates for the antenna.
+
+--
+#### npoint
+
+Unclear. This seems to be involved in some kind of calibration, however.
+
+--
+#### beamsw
+
+Unclear. The help file states that it is "beam switch".
+
+--
+#### freq
+
+Allows the user to change the frequency at which to observe. The help file indicates that it is possible to pass in optional arguments to adjust the bandwidth as well.
+
+--
+#### offset
+
+Allows user to specify an offset in the az el coordinates.
+
+--
+#### record
+
+Prompts the user for a file name and records data to that file.
+
+--
+#### cmdfl
+
+When selected, the program will run (or try to run) whatever commands exist in the cmd.txt file. This feature could be useful when developing automation for the program.
+
+--
+#### cal
+
+Allows the user to calibrate the telescope, with different modes of calibration.
+
+--
+#### help
+
+Brings up a help window that specifies some information on the buttons and commands accepted by the program.
+
+--
+#### exit
+
+Exits the program.
+
+--
+
+
+### Files and Functions
+
 ***
 
 #### 60-mcc.rules 

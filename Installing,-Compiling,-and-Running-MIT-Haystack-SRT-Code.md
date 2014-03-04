@@ -1,3 +1,8 @@
+These instructions were developed as a guide from a clean download of source files from the MIT Haystack Observatory website. If using the code pulled from the repository, some of the steps (modifying the srtnmake script for example) may not be necessary, but the guide should still hold, overall.
+
+
+
+
 **Note that these instructions were written for Ubuntu 12.10**
 
 ```shell

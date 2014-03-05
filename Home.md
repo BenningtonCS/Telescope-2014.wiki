@@ -7,6 +7,7 @@ Welcome to the Telescope-2014 wiki!
 * [Schedule](https://github.com/BenningtonCS/Telescope-2014/wiki/Schedule-Working-3-4-14)
 * [SRTN Testing with NooElec R820T SDR & DVB T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/SRTN-Testing-with-NooElec-R820T-SDR-&-DVB-T-NESDR-Mini)
 * [SRTN Outline](https://github.com/BenningtonCS/Telescope-2014/wiki/STRN-Outline)
+* [Tool Manifest](https://github.com/BenningtonCS/Telescope-2014/wiki/Tool-Manifest)
 
 
 

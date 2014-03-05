@@ -7,9 +7,11 @@
     * for dish and base assembly
 * Wire cutter/stripper 
     * Erick has some
-    * Physics lab tool kit has some
+    * In Physics lab tool box
 * Needle Nose Pliers 
+    * In Physics lab tool box
 * Labeler
 * Ruler
 * Scissors
 * Electrical Tape
+    * In Andrew's Office

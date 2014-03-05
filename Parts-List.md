@@ -1,9 +1,7 @@
 ### Parts List:
 
-
-SPID Elektronik Rot2Prog
-
-Mean Well SP-320-15
+* [SPID Elektronik Rot2Prog](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-spid-elektronik-rot2prog)
+* [Mean Well SP-320-15](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mean-well-sp-320-15)
 
 
 

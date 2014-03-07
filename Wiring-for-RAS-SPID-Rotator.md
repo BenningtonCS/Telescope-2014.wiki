@@ -1,3 +1,9 @@
+#### Tool List
+* Screwdriver
+* Utility Knife
+* Adjustable Wrench
+
+#### Instructions
 Note: Pictures need to be added
 
 On the rotator, there is a plate with two screws and two waterproofed wire outputs. On the face next to the plate should be a sticker detailing the EL AZ wiring.

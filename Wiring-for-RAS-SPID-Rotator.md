@@ -1,0 +1,14 @@
+Note: Pictures need to be added
+
+On the rotator, there is a plate with two screws and two waterproofed wire outputs. On the face next to the plate should be a sticker detailing the EL AZ wiring.
+
+First, unscrew/remove the two waterproof outlets, and unscrew the two screws on the plate. 
+
+The edge of the plate may be painted over, so use a utility knife to edge the plate.
+
+Using the back of a screwdriver, tap around the corners of the plate to loosen it.
+
+Using a screwdriver or some other means of leverage, insert one end into a hole left from unscrewing the waterproof outlet, and pry off the plate. This may take some time since the plate has a tight fit.
+
+Underneath the plate are two wiring terminals, one for AZ and one for EL.
+

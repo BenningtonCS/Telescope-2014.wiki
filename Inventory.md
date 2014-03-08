@@ -20,9 +20,11 @@
 * Copper Tape
 * Aluminum Enclosure
 * 22-gauge orange copper wire
-* 
 
 ### NEED
 * Copper foil
 * Cake Pan 7” x 3”
 * Sytofoam rod 2.5”x24” 
+* 6061 aluminum sheet 0.09”thick, 5.7”x2.16”
+* ¼-20x3.25” (quantity not specified in parts list)
+* 

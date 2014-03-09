@@ -11,7 +11,7 @@
 * 1 ACX1430-ND SMAM to SMA-M right angle adapter
 * 1 086-4SM+ 4” hand flex SMA-M to SMA-M cable
 * 086-6SM+ 6” hand flex SMA-M to SMA-M cable
-* UT-085 085 semi-rigid coaxial
+* UT-085 085 semi-rigid coaxial cable
 * 1 J998-ND SMA-F to solder pin, bulkhead connector
 
 ## Hardware

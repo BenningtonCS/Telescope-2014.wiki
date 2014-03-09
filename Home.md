@@ -4,6 +4,7 @@ Welcome to the Telescope-2014 wiki!
 
 
 * [Installing, Compiling, and Running MIT Haystack SRT Code](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing,-Compiling,-and-Running-MIT-Haystack-SRT-Code)
+* [Inventory](https://github.com/BenningtonCS/Telescope-2014/wiki/Inventory)
 * [Parts List](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List)
 * [Schedule](https://github.com/BenningtonCS/Telescope-2014/wiki/Schedule-Working-3-4-14)
 * [SRTN Testing with NooElec R820T SDR & DVB T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/SRTN-Testing-with-NooElec-R820T-SDR-&-DVB-T-NESDR-Mini)

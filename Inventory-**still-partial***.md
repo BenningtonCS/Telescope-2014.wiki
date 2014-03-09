@@ -22,9 +22,35 @@
 * 22-gauge orange copper wire
 
 ### NEED
-* Copper foil
+* Copper foil (?)
 * Cake Pan 7” x 3”
 * Sytofoam rod 2.5”x24” 
 * 6061 aluminum sheet 0.09”thick, 5.7”x2.16”
-* ¼-20x3.25” (quantity not specified in parts list)
-* 
+* cap screw ¼-20x3.25” (quantity not specified in parts list)
+* 4 lock washers, 6-32
+* 2 machine screws, 6-32x1/2"
+* 4 machine screws, 6-32X1"
+* 14 nuts, 6-32
+* 1 nut 1/4-20
+* 2 washers 1/4"
+* 3 O-rings, 7/32"
+
+# Dish and Rotor
+## HAVE
+* Rotor
+* Rotor Controller
+* Rotor controller power supply
+* satellite dish
+* dish base (mount)
+(all hardware for assembling the dish/base comes with its respective item)
+
+# Dongle Parts List Addendum
+## HAVE
+* 5 BNC Female to F male
+* 1 BNC to SMA adapter
+* Wall Wart 12VDC 1 amp
+* Dongle
+* Power Injector
+
+## NEED
+* In-line amplifier RCA VHD903

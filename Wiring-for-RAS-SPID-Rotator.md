@@ -4,11 +4,15 @@
 * Adjustable Wrench
 
 #### Instructions
-Note: Pictures need to be added
-
 On the rotator, there is a plate with two screws and two waterproofed wire outputs. On the face next to the plate should be a sticker detailing the EL AZ wiring.
 
+![](http://i.imgur.com/Z2l0nXB.jpg)
+
 First, unscrew/remove the two waterproof outlets, and unscrew the two screws on the plate. 
+
+![](http://i.imgur.com/WuL1dk8.jpg)
+
+![](http://i.imgur.com/sFZK9Kr.jpg)
 
 The edge of the plate may be painted over, so use a utility knife to edge the plate.
 
@@ -16,5 +20,8 @@ Using the back of a screwdriver, tap around the corners of the plate to loosen i
 
 Using a screwdriver or some other means of leverage, insert one end into a hole left from unscrewing the waterproof outlet, and pry off the plate. This may take some time since the plate has a tight fit.
 
+![](http://i.imgur.com/vp3noEV.jpg)
+
 Underneath the plate are two wiring terminals, one for AZ and one for EL.
 
+![](http://i.imgur.com/tlYhDaI.jpg)

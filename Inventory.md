@@ -37,9 +37,9 @@
 
 # Dish and Rotor
 ## HAVE
-* Rotor
-* Rotor Controller
-* Rotor controller power supply
+* Rotor (RAS SPID Rotator)
+* Rotor Controller ( [SPID Elektronik Rot2Prog](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-spid-elektronik-rot2prog) )
+* Rotor controller power supply ( [Mean Well SP-320-15](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mean-well-sp-320-15) )
 * satellite dish
 * dish base (mount)
 (all hardware for assembling the dish/base comes with its respective item)
@@ -49,7 +49,7 @@
 * 5 BNC Female to F male
 * 1 BNC to SMA adapter
 * Wall Wart 12VDC 1 amp
-* Dongle
+* Dongle (NooElec R820T SDR & DVB-T NESDR Mini)
 * Power Injector
 
 ## NEED

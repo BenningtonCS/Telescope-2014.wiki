@@ -1,16 +1,16 @@
 # Feed and LNA
 ## Modules
 ### HAVE
-* 2 ZX60-1614LN-S Amplifiers
-* 1 VBF-1445+ Bandpass Filter
-* 1 ZFBT-4R2G-FT+ Bias Tee
+* 2 [Mini-Circuits Amplifier ZX60-1614LN-S](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-amplifier-zx60-1614ln-s)
+* 1 [Mini-Circuits Bandpass Filter VBF-1445+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-bandpass-filter-vbf-1445)
+* 1 [Mini-Circuits Bias Tee ZFBT-4R2G-FT+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-bias-tee-zfbt-4r2g-ft)
 
 ## Cables, Connectors, Adapters
 ### HAVE
-* 2 SF-SF50+ SMA-f to SMA-f adapters
+* 2 [Mini-Circuits Adapter SMA-F to SMA-F SF-SF50+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-adapter-sma-f-to-sma-f-sf-sf50)
 * 1 ACX1430-ND SMAM to SMA-M right angle adapter
-* 1 086-4SM+ 4” hand flex SMA-M to SMA-M cable
-* 086-6SM+ 6” hand flex SMA-M to SMA-M cable
+* 1 [Mini-Circuits Coaxial Cable 086-4SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-4sm)
+* [Mini-Circuits Coaxial Cable 086-6SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-6sm)
 * UT-085 085 semi-rigid coaxial cable
 * 1 J998-ND SMA-F to solder pin, bulkhead connector
 
@@ -37,7 +37,7 @@
 
 # Dish and Rotor
 ## HAVE
-* Rotor (RAS SPID Rotator)
+* Rotor ( [RAS SPID Rotator](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-ras-spid-rotator) )
 * Rotor Controller ( [SPID Elektronik Rot2Prog](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-spid-elektronik-rot2prog) )
 * Rotor controller power supply ( [Mean Well SP-320-15](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mean-well-sp-320-15) )
 * satellite dish
@@ -49,7 +49,7 @@
 * 5 BNC Female to F male
 * 1 BNC to SMA adapter
 * Wall Wart 12VDC 1 amp
-* Dongle (NooElec R820T SDR & DVB-T NESDR Mini)
+* Dongle ( [NooElec R820T SDR & DVB-T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-nooelec-r820t-sdr--dvb-t-nesdr-mini) )
 * Power Injector
 
 ## NEED

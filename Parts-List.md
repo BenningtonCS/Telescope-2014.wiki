@@ -2,7 +2,16 @@
 
 * [SPID Elektronik Rot2Prog](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-spid-elektronik-rot2prog)
 * [Mean Well SP-320-15](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mean-well-sp-320-15)
-
+* [NooElec R820T SDR & DVB-T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-nooelec-r820t-sdr--dvb-t-nesdr-mini)
+* [Esperanza EM111 Wired 5D Optical Mouse](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-esperanza-em111-wired-5d-optical-mouse)
+* [RAS SPID Rotator](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-ras-spid-rotator)
+* [Mini-Circuits Amplifier ZX60-1614LN-S](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-amplifier-zx60-1614ln-s)
+* [Mini-Circuits Bias Tee ZFBT-4R2G-FT+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-bias-tee-zfbt-4r2g-ft)
+* [Mini-Circuits Coaxial Cable 086-6SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-6sm)
+* [Mini-Circuits Coaxial Cable 086-4SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-4sm)
+* [Mini-Circuits Adapter SMA-F to SMA-F SF-SF50+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-adapter-sma-f-to-sma-f-sf-sf50)
+* [Mini-Circuits Bandpass Filter VBF-1445+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-bandpass-filter-vbf-1445)
+* [Unidentified](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-unidentified)
 
 
 ***
@@ -96,6 +105,6 @@ _Note: Will add picture of wiring locations and descriptions once all wiring to 
 
 
 
-
+### Unidentified
 
 [This is something..](http://i.imgur.com/xPYPOIA.jpg)

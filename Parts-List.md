@@ -21,3 +21,81 @@
 _Note: Will add picture of wiring locations and descriptions once all wiring to power supply is complete_
 
 ![](http://i.imgur.com/6dfQgTB.jpg)
+
+--
+
+### NooElec R820T SDR & DVB-T NESDR Mini
+[Product Page](http://www.nooelec.com/store/software-defined-radio/sdr-receivers/tv28tv2-sdr-dvb-t-usb-stick-set.html#.Ux3HInlS1dk)
+
+![](http://i.imgur.com/tZzABlc.jpg)
+
+--
+
+### Esperanza EM111 Wired 5D Optical Mouse
+[Product Page](http://esperanza.pl/esperanza-mysz-em111-5d-optyczna-usb,58,67.html)
+
+![](http://i.imgur.com/Q6hkHnC.jpg)
+
+
+--
+
+### RAS SPID Rotator
+[Product Page](http://www.spid.alpha.pl/english/11.php)
+
+![](http://i.imgur.com/AaA6IPa.jpg)
+
+(Image with AZ EL terminals exposed)
+![](http://i.imgur.com/6W1pVMX.jpg)
+
+--
+
+### Mini-Circuits Amplifier ZX60-1614LN-S
+[Product Specifications](http://www.minicircuits.com/pdfs/ZX60-1614LN.pdf)
+
+![](http://i.imgur.com/eFiqpKq.jpg)
+
+--
+
+### Mini-Circuits Bias Tee ZFBT-4R2G-FT+
+[Product Specifications](http://www.minicircuits.com/pdfs/ZFBT-4R2G-FT+.pdf)
+
+![](http://i.imgur.com/4NJeaIa.jpg)
+
+--
+
+### Mini-Circuits Coaxial Cable 086-6SM+
+[Product Specifications](http://www.minicircuits.com/pdfs/086-6SM+.pdf)
+
+![](http://i.imgur.com/BPkVT5n.jpg)
+
+--
+
+### Mini-Circuits Coaxial Cable 086-4SM+
+[Product Specifications](http://www.minicircuits.com/pdfs/086-4SM+.pdf)
+
+![](http://i.imgur.com/anjIxAH.jpg)
+
+--
+
+### Mini-Circuits Adapter SMA-F to SMA-F SF-SF50+
+[Product Specifications](http://www.minicircuits.com/pdfs/SF-SF50+.pdf)
+
+![](http://i.imgur.com/uvt1S3l.jpg)
+
+--
+
+### Mini-Circuits Bandpass Filter VBF-1445+
+[Product Specifications](http://www.minicircuits.com/pdfs/VBF-1445+.pdf)
+
+![](http://i.imgur.com/rsLge5j.jpg)
+
+
+
+
+
+
+
+
+
+
+[This is something..](http://i.imgur.com/xPYPOIA.jpg)

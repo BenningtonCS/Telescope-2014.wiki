@@ -178,6 +178,13 @@ _Note: Will add picture of wiring locations and descriptions once all wiring to 
 
 --
 
+### SMA Male to SMA Male Coupler
+[Product Page](http://www.radioshack.com/product/index.jsp?productId=3150584)
+
+![](http://i.imgur.com/4UOYLfX.jpg)
+
+--
+
 
 
 

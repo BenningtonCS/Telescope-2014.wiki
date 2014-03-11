@@ -1,4 +1,3 @@
-## Building the LNA
 * Attached the coupler to the "In" side of Amp 1.
 * Then attached the bandpass filter to the "Out" side of Amp 1.
 ![](http://i.imgur.com/Sr1DArV.jpg)

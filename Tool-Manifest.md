@@ -2,6 +2,7 @@
     * In Metal Shop
 * Soldering station 
     * The physics lab has a soldering iron + solder
+    * Erick also has butane-powered solder kit
 * Socket wrench/set 
     * Standard set
     * for dish and base assembly
@@ -14,4 +15,6 @@
 * Ruler
 * Scissors
 * Electrical Tape
-    * In Andrew's Office
+    * In Physics Lab tool box
+* Screwdriver
+* Utility Knife

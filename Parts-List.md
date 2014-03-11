@@ -11,6 +11,16 @@
 * [Mini-Circuits Coaxial Cable 086-4SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-4sm)
 * [Mini-Circuits Adapter SMA-F to SMA-F SF-SF50+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-adapter-sma-f-to-sma-f-sf-sf50)
 * [Mini-Circuits Bandpass Filter VBF-1445+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-bandpass-filter-vbf-1445)
+* [Channel Vision Power Injector CVT-PI](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-channel-vision-power-injector-cvt-pi)
+* [E-Flite EFLC4000 AC to 12VDC, 1.5-Amp Power Supply](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-e-flite-eflc4000-ac-to-12vdc-15-amp-power-supply)
+* [Twin Industries 7100-45 PCB](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-twin-industries-7100-45-pcb)
+* [J998-ND SMA-F to Solder Pin, Bulkhead Connector](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-j998-nd-sma-f-to-solder-pin-bulkhead-connector)
+* [ACX1430-ND SMA-M to SMA-M Right Angle Adapter](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-acx1430-nd-sma-m-to-sma-m-right-angle-adapter)
+* [3M Adhesive Copper Foil Tape](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-3m-adhesive-copper-foil-tape)
+* [Consolidated Electronic Wire & Cable 22 Gauge Orange Copper Wire](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-consolidated-electronic-wire--cable-22-gauge-orange-copper-wire)
+* [UT-085 Semi-Rigid Coaxial Cable](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-ut-085-semi-rigid-coaxial-cable)
+* [BNC Female to F Male](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-bnc-female-to-f-male)
+* [BNC to SMA Adapter](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-bnc-to-sma-adapter)
 * [Unidentified](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-unidentified)
 
 

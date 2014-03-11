@@ -98,7 +98,75 @@ _Note: Will add picture of wiring locations and descriptions once all wiring to 
 
 ![](http://i.imgur.com/rsLge5j.jpg)
 
+--
 
+### Channel Vision Power Injector CVT-PI
+[Product Page](http://www.channelvision.com/products/splitters-taps/power-injector/)
+
+![](http://i.imgur.com/9VInRAp.jpg)
+
+--
+
+### E-Flite EFLC4000 AC to 12VDC, 1.5-Amp Power Supply
+[Product Page](http://www.e-fliterc.com/Products/Default.aspx?ProdID=EFLC4000)
+
+![](http://i.imgur.com/081NBcd.jpg)
+
+--
+
+### Twin Industries 7100-45 PCB
+[Product Page](http://www.alliedelec.com/search/productdetail.aspx?SKU=70012507)
+
+![](http://i.imgur.com/DWp4TWs.jpg)
+
+--
+
+### J998-ND SMA-F to Solder Pin, Bulkhead Connector
+[Product Page](http://www.digikey.com/product-detail/en/142-0701-491/J998-ND/441078)
+
+![](http://i.imgur.com/bjHAnSd.jpg)
+
+--
+
+### ACX1430-ND SMA-M to SMA-M Right Angle Adapter
+
+![](http://i.imgur.com/nHYbXqw.jpg)
+
+--
+
+### 3M Adhesive Copper Foil Tape
+[Product Page](http://solutions.3m.com/wps/portal/3M/en_US/Electronics_NA/Electronics/Products/Product_Catalog/~/3M-Copper-Foil-Shielding-Tape-1181?N=4294299972+5153906&Nr=AND(hrcy_id%3A0LVGJ7F2TNgs_TPHDKZRKGG_N2RL3FHWVK_GPD0K8BC31gv)&rt=d)
+
+![](http://i.imgur.com/IJmeakk.jpg)
+
+--
+
+### Consolidated Electronic Wire & Cable 22 Gauge Orange Copper Wire
+
+![](http://i.imgur.com/Edmq5BX.jpg)
+
+--
+
+### UT-085 Semi-Rigid Coaxial Cable
+[Product Pate](http://www.cdiweb.com/ProductDetail/UT085AA50085/228831/)
+
+![](http://i.imgur.com/s22mALn.jpg)
+
+--
+
+### BNC Female to F Male
+[Product Page](http://www.cablesforless.com/Adapter-F-Type-Male-To-BNC-Female-P5010C83.aspx)
+
+![](http://i.imgur.com/25vIKSa.jpg)
+
+--
+
+### BNC to SMA Adapter
+[Product Page](http://www.jameco.com/1/1/836-ch-7820-n-r-connector-rf-adapter-sma-male-bnc-female.html)
+
+![](http://i.imgur.com/ma73Xsc.jpg)
+
+--
 
 
 

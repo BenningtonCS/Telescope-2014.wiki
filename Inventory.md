@@ -8,18 +8,18 @@
 ## Cables, Connectors, Adapters
 ### HAVE
 * 2 [Mini-Circuits Adapter SMA-F to SMA-F SF-SF50+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-adapter-sma-f-to-sma-f-sf-sf50)
-* 1 ACX1430-ND SMAM to SMA-M right angle adapter
+* 1 [ACX1430-ND SMA-M to SMA-M Right Angle Adapter](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-acx1430-nd-sma-m-to-sma-m-right-angle-adapter)
 * 1 [Mini-Circuits Coaxial Cable 086-4SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-4sm)
 * [Mini-Circuits Coaxial Cable 086-6SM+](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-mini-circuits-coaxial-cable-086-6sm)
-* UT-085 085 semi-rigid coaxial cable
-* 1 J998-ND SMA-F to solder pin, bulkhead connector
+* [UT-085 Semi-Rigid Coaxial Cable](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-ut-085-semi-rigid-coaxial-cable)
+* 1 [J998-ND SMA-F to Solder Pin, Bulkhead Connector](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-j998-nd-sma-f-to-solder-pin-bulkhead-connector)
 
 ## Hardware
 ### HAVE
-* 1 PC board
-* Copper Tape
+* 1 PC board ( [Twin Industries 7100-45 PCB](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-twin-industries-7100-45-pcb) )
+* Copper Tape ( [3M Adhesive Copper Foil Tape](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-3m-adhesive-copper-foil-tape) )
 * Aluminum Enclosure
-* 22-gauge orange copper wire
+* 22-gauge orange copper wire ( [Consolidated Electronic Wire & Cable 22 Gauge Orange Copper Wire](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-consolidated-electronic-wire--cable-22-gauge-orange-copper-wire) )
 
 ### NEED
 * Copper foil (?)
@@ -46,11 +46,11 @@
 
 # Dongle Parts List Addendum
 ## HAVE
-* 5 BNC Female to F male
-* 1 BNC to SMA adapter
-* Wall Wart 12VDC 1 amp
+* 5 [BNC Female to F Male](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-bnc-female-to-f-male)
+* 1 [BNC to SMA Adapter](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-bnc-to-sma-adapter)
+* [E-Flite EFLC4000 AC to 12VDC, 1.5-Amp Power Supply](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-e-flite-eflc4000-ac-to-12vdc-15-amp-power-supply)
 * Dongle ( [NooElec R820T SDR & DVB-T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-nooelec-r820t-sdr--dvb-t-nesdr-mini) )
-* Power Injector
+* [Channel Vision Power Injector CVT-PI](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List#wiki-channel-vision-power-injector-cvt-pi)
 
 ## NEED
 * In-line amplifier RCA VHD903

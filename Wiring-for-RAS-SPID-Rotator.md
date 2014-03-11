@@ -1,3 +1,5 @@
+The document that came with the rotator can be found [here](https://github.com/BenningtonCS/Telescope-2014/wiki/SPID-Antenna-Rotator-Setup---Getting-Started) for additional information on the rotator and wiring it.
+
 #### Tool List
 * Screwdriver
 * Utility Knife

@@ -1,9 +1,12 @@
 The document that came with the rotator can be found [here](https://github.com/BenningtonCS/Telescope-2014/wiki/SPID-Antenna-Rotator-Setup---Getting-Started) for additional information on the rotator and wiring it.
 
 #### Tool List
-* Screwdriver
+* Screwdriver (Phillips)
 * Utility Knife
 * Adjustable Wrench
+* Small Screwdrivers (Phillips & Flathead)
+* Soldering Iron
+* Solder
 
 #### Instructions
 On the rotator, there is a plate with two screws and two waterproofed wire outputs. On the face next to the plate should be a sticker detailing the EL AZ wiring.
@@ -33,7 +36,7 @@ Underneath the plate are two wiring terminals, one for AZ and one for EL.
 
 A set of test cables were made, approx. 75 cm long. Our test cables consisted of four cables, each cable containing two wires, so there were two cables per terminal, or four wires per terminal. The ends of the wires were stripped and tinned. 
 
-
+![](http://i.imgur.com/RWj1ep4.jpg)
 
 The ends of the wires were secured in their respective rotator terminal. 
 
@@ -42,6 +45,7 @@ The ends of the wires were secured in their respective rotator terminal.
 
 The free end was then soldered to a head which connects to the controller. 
 
+![](http://i.imgur.com/Hjh6U52.jpg)
 
 The head was assembled and connected to the controller.
 

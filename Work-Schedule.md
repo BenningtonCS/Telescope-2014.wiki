@@ -1,0 +1,52 @@
+#### 3/4/14 - 3/11/14 
+* Build LNA and Feed
+* Test controller and motor with srtn
+* Update wiki with parts pictures and general project info
+* Beef up documentation for code where possible
+
+#### 3/11/14 - 3/18/14 
+* Test for interference
+* Prep for roof build -> test rotor, figure out dish location, figure out dish construction logistics
+* Continue to build up documentation for code where possible
+
+#### 3/18/14 - 3/25/14
+
+
+#### 3/25/14 - 4/1/14
+* Make centralized config file(s)
+* Put all constants into a constants file, all files should reference constants file
+* Improve documentation as progress is made
+* Improve naming conventions
+
+#### 4/1/14 - 4/8/14
+* Begin to separate out UI from back-end
+* Improve documentation and all help files
+* Improve naming conventions
+
+#### 4/8/14 - 4/15/14
+* Bake in lat/long finder logic
+* Clean up srt.cat, make an example file for it which better outlines keywords and keyword usage
+* Improve documentation
+* Improve naming conventions
+
+#### 4/15/14 - 4/22/14
+* Bug fixes
+* Improve documentation
+* Improve naming conventions
+
+#### 4/22/14 - 4/29/14
+* Create installer/makefile to build the program
+* Bug fixes and hardware failure handling (namely the dongle)
+* Improve documentation
+* Improve naming conventions
+
+#### 4/29/14 - 5/6/14
+* Add functionality/readability to GUI
+* Improve documentation
+* Improve naming conventions
+
+#### 5/6/14 - 5/13/14
+* Build and test for other OSes/Architectures
+
+#### 5/13/14 - 5/20/14
+* Build and test for other OSes/Architectures

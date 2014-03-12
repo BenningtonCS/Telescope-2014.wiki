@@ -8,7 +8,7 @@ Welcome to the Telescope-2014 wiki!
 * [Tool Manifest](https://github.com/BenningtonCS/Telescope-2014/wiki/Tool-Manifest)
 
 ##### Schedule
-* [Weekly Schedule](https://github.com/BenningtonCS/Telescope-2014/wiki/Schedule-Working-3-4-14)
+* [Weekly Schedule](https://github.com/BenningtonCS/Telescope-2014/wiki/Work-Schedule)
 
 ##### Instructions
 * [Installing, Compiling, and Running MIT Haystack SRT Code](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing,-Compiling,-and-Running-MIT-Haystack-SRT-Code)

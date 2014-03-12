@@ -27,3 +27,28 @@ Using a screwdriver or some other means of leverage, insert one end into a hole 
 Underneath the plate are two wiring terminals, one for AZ and one for EL.
 
 ![](http://i.imgur.com/tlYhDaI.jpg)
+
+
+#### Test Cables to Controller
+
+A set of test cables were made, approx. 75 cm long. Our test cables consisted of four cables, each cable containing two wires, so there were two cables per terminal, or four wires per terminal. The ends of the wires were stripped and tinned. 
+
+
+
+The ends of the wires were secured in their respective rotator terminal. 
+
+![](http://i.imgur.com/ANOPLEM.jpg)
+
+
+The free end was then soldered to a head which connects to the controller. 
+
+
+The head was assembled and connected to the controller.
+
+![](http://i.imgur.com/iRSECKG.jpg)
+
+Once everything was secure and connected, the power supply and controller were turned on, with the mouse attached to the controller. 
+
+![](http://i.imgur.com/1ZEy4fF.jpg)
+
+The 'F' button on the controller was pressed, and then the mouse was able to control the rotator!

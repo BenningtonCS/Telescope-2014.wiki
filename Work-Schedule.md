@@ -28,6 +28,7 @@
 
 #### 3/25/14 - 4/1/14
 **Hardware**
+* Assemble dish base and dish
 
 **Software**
 * Make centralized config file(s)

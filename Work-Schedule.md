@@ -11,7 +11,6 @@
 
 #### 3/11/14 - 3/18/14 
 **Hardware**
-* Test for interference
 * Prep for roof build -> test rotor, figure out dish location, figure out dish construction logistics
 
 **Software**
@@ -20,11 +19,15 @@
 --
 
 #### 3/18/14 - 3/25/14
-
+**Hardware**
+* Build Feed once parts are assembled
+* Test Roof for RF interference once feed is completed
+* Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement
 
 --
 
 #### 3/25/14 - 4/1/14
+**Hardware**
 
 **Software**
 * Make centralized config file(s)

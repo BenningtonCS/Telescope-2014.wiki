@@ -20,15 +20,24 @@
 
 #### 3/18/14 - 3/25/14
 **Hardware**
-* Build Feed once parts are assembled
-* Test Roof for RF interference once feed is completed
-* Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement
+* Build Feed 
+* Test Roof for RF interference once feed is completed (if needed, move to week of 3/25/14)
+* Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement (if needed, move to week of 3/25/14)
+* For placement of dish remember to think about having unblocked trees nearby for calibration, make sure we can drill through roof for cables
 
 --
 
 #### 3/25/14 - 4/1/14
 **Hardware**
+
+If tasks from last week not complete:
+* Test Roof for RF interference
+* Verify dish placement
+
+If tasks from last week complete:
+* Decide which mount style we will use
 * Assemble dish base and dish
+* Mount dish if possible
 
 **Software**
 * Make centralized config file(s)

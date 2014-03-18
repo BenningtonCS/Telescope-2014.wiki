@@ -75,6 +75,7 @@ If tasks from last week not complete:
 
 If tasks from last week complete:
 * Make modifications to roof 
+* fire it up
 
 **Software**
 * Bake in lat/long finder logic

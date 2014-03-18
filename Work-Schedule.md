@@ -100,6 +100,10 @@ If tasks from last week not complete:
 --
 
 #### 4/22/14 - 4/29/14
+**Hardware**
+* Troubleshoot, make fixes/mods as needed
+* Full test of telescope capabilities -- make sure full az/el movement is possible, make sure signal is strong enough for observing 
+
 **Software**
 * Create installer/makefile to build the program
 * Bug fixes and hardware failure handling (namely the dongle)

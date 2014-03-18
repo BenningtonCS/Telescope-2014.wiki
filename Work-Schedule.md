@@ -86,6 +86,12 @@ If tasks from last week complete:
 --
 
 #### 4/15/14 - 4/22/14
+**Hardware**
+
+If tasks from last week not complete:
+* make roof mods
+* fire it up
+
 **Software**
 * Bug fixes
 * Improve documentation

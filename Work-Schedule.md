@@ -25,6 +25,11 @@
 * Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement (if needed, move to week of 3/25/14)
 * For placement of dish remember to think about having unblocked trees nearby for calibration, make sure we can drill through roof for cables
 
+**Software**
+* Continue documenting code
+* Get rotator to work via USB
+
+
 --
 
 #### 3/25/14 - 4/1/14

@@ -33,11 +33,12 @@
 If tasks from last week not complete:
 * Test Roof for RF interference
 * Verify dish placement
+* Request for room access Tuesday 3/25/14 2 pm
+* Decide which mount style we will use
 
 If tasks from last week complete:
 * Decide which mount style we will use
 * Assemble dish base and dish
-* Mount dish if possible
 
 **Software**
 * Make centralized config file(s)
@@ -48,6 +49,16 @@ If tasks from last week complete:
 --
 
 #### 4/1/14 - 4/8/14
+**Hardware**
+
+If tasks from last week not complete:
+* Build base and dish
+
+If tasks from last week complete:
+* Mount Dish
+  -- Request for roof access Tuesday 4/1/14 2 pm
+* Decide where we need to modify roof for running cables
+
 **Software**
 * Begin to separate out UI from back-end
 * Improve documentation and all help files
@@ -56,6 +67,15 @@ If tasks from last week complete:
 --
 
 #### 4/8/14 - 4/15/14
+**Hardware**
+
+If tasks from last week not complete:
+* Mount Dish -- request for roof access Tuesday 4/18/14 2 pm
+* Decide where to make roof mods
+
+If tasks from last week complete:
+* Make modifications to roof 
+
 **Software**
 * Bake in lat/long finder logic
 * Clean up srt.cat, make an example file for it which better outlines keywords and keyword usage

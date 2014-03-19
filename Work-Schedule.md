@@ -83,10 +83,13 @@ If tasks from last week complete:
 * fire it up
 
 **Software**
-* Bake in lat/long finder logic
+* Continue separating back end from UI
 * Clean up srt.cat, make an example file for it which better outlines keywords and keyword usage
 * Improve documentation
 * Improve naming conventions
+
+Optional tasks:
+* Begin baking in lat/long finder
 
 --
 
@@ -98,6 +101,7 @@ If tasks from last week not complete:
 * fire it up
 
 **Software**
+* Write unit tests for the system
 * Bug fixes
 * Improve documentation
 * Improve naming conventions
@@ -110,8 +114,9 @@ If tasks from last week not complete:
 * Full test of telescope capabilities -- make sure full az/el movement is possible, make sure signal is strong enough for observing 
 
 **Software**
+* Write end to end tests for the system
 * Create installer/makefile to build the program
-* Bug fixes and hardware failure handling (namely the dongle)
+* Bug fixes and hardware failure handling
 * Improve documentation
 * Improve naming conventions
 
@@ -119,7 +124,9 @@ If tasks from last week not complete:
 
 #### 4/29/14 - 5/6/14
 **Software**
+* Test software on Linux build, ensure stability
 * Add functionality/readability to GUI
+* Fix existing bugs
 * Improve documentation
 * Improve naming conventions
 
@@ -127,10 +134,12 @@ If tasks from last week not complete:
 
 #### 5/6/14 - 5/13/14
 **Software**
+* Test software on Linux build, ensure stability
 * Build and test for other OSes/Architectures
 
 --
 
 #### 5/13/14 - 5/20/14
 **Software**
+* Test software on Linux build, ensure stability
 * Build and test for other OSes/Architectures

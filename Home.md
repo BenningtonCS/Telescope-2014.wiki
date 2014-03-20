@@ -20,6 +20,7 @@ Welcome to the Telescope-2014 wiki!
 * [SRTN Testing with NooElec R820T SDR & DVB T NESDR Mini](https://github.com/BenningtonCS/Telescope-2014/wiki/SRTN-Testing-with-NooElec-R820T-SDR-&-DVB-T-NESDR-Mini)
 
 ##### Process
+* [Building the Feed](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-Feed)
 * [Building the LNA](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-LNA)
 
 

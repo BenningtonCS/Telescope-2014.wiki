@@ -1,0 +1,1 @@
+Below are what we gathered from our March 21st roof access.

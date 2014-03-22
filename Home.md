@@ -14,6 +14,7 @@ Welcome to the Telescope-2014 wiki!
 * [Installing, Compiling, and Running MIT Haystack SRT Code](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing,-Compiling,-and-Running-MIT-Haystack-SRT-Code)
 * [SPID Antenna Rotator Setup / Getting Started](https://github.com/BenningtonCS/Telescope-2014/wiki/SPID-Antenna-Rotator-Setup---Getting-Started)
 * [SRTN Outline](https://github.com/BenningtonCS/Telescope-2014/wiki/STRN-Outline)
+* [RAS SPID Controller Settings](https://github.com/BenningtonCS/Telescope-2014/wiki/RAS-SPID-Controller-Settings)
 * [Wiring for RAS SPID Rotator](https://github.com/BenningtonCS/Telescope-2014/wiki/Wiring-for-RAS-SPID-Rotator)
 
 ##### Testing

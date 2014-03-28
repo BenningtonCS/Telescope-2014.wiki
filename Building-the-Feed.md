@@ -10,7 +10,7 @@ We put the plate in a vice which we secured on the drill press table with some h
 
 #Drilling Aluminum Cake Pan
 We made the measurements of the cake pan working out from the center which we found by transecting the circle and then making perpendicular rays from the center of each line cutting across the arc. This proved to be adequately precise. 
- 
+![](<a href="http://imgur.com/4diGWJY"><img src="http://i.imgur.com/4diGWJY.jpg" title="Hosted by imgur.com"/></a>) 
 The cake pan was more of a challenge to drill than the base plate as it was tricky to secure to the drill press table so we could make accurate holes. We ended up putting a 4" piece of angle iron on the pan and then clamping that down to the edges of the table. 
 
 #Minor concerns

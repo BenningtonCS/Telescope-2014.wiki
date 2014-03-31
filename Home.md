@@ -12,6 +12,7 @@ Welcome to the Telescope-2014 wiki!
 
 ##### Instructions
 * [Installing, Compiling, and Running MIT Haystack SRT Code](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing,-Compiling,-and-Running-MIT-Haystack-SRT-Code)
+* [Installing Source on Fedora](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing-Source-on-Fedora)
 * [SPID Antenna Rotator Setup / Getting Started](https://github.com/BenningtonCS/Telescope-2014/wiki/SPID-Antenna-Rotator-Setup---Getting-Started)
 * [SRTN Outline](https://github.com/BenningtonCS/Telescope-2014/wiki/STRN-Outline)
 * [RAS SPID Controller Settings](https://github.com/BenningtonCS/Telescope-2014/wiki/RAS-SPID-Controller-Settings)

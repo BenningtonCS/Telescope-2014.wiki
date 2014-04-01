@@ -25,6 +25,8 @@ Welcome to the Telescope-2014 wiki!
 * [Building the Feed](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-Feed)
 * [Building the LNA](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-LNA)
 * [Roof Day: March 21](https://github.com/BenningtonCS/Telescope-2014/wiki/Roof-Day:-March-21)
+* [Building the Dish](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-Dish)
+* [Building the Roof Mount](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-roof-mount)
 
 ## Additional Resources
 

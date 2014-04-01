@@ -28,18 +28,35 @@ The cake pan is made of what seems to be a softer aluminum than the LNA base pla
 
 #Making helical antenna
 We cut out strips of copper tape with an X-acto knife and a straight edge. 
+![](http://i.imgur.com/ymnjKFa.jpg)
 
 Then we measured marked the styrofoam rod at even intervals as specified by the manual to get a consistent helix with the tape.
+![](http://i.imgur.com/nK4W3QN.jpg)
+
+![](http://i.imgur.com/3jkTE4c.jpg)
 
 Once the tape was applied we soldered on 26.25mmx13mm piece of copper tape for impedance matching section. Note: It is important to include an extra 3-4mm on the long side of the rectangle so that it can be attached to the helix. In the process we melted some of the rod. This should be ok as long as the tape stays in a helix.
+![](http://i.imgur.com/iY12ACK.jpg)
+
+![](http://i.imgur.com/OgAnbnC.jpg)
 
 The we soldered the end of the helix to the SMA connector. MIT cut off some of the ground pins to make that easier. We left them on and it worked out the same. 
+![](http://i.imgur.com/wzoJyo3.jpg)
 
 #Drilling/cutting PC board
 
 We cut the PC board into 63mm squares (We had enough PC board to make a couple back ups).
+![](http://i.imgur.com/ZJQPncY.jpg)
 
 Then we drilled holes in it as specified by the manual using a drill press. It was relatively easy to secure the board in a vice for drilling. 
+![](http://i.imgur.com/R4TouSA.jpg)
 
 #Assembly
 All the components were then bolted together.
+![](http://i.imgur.com/jgcKehD.jpg)
+
+![](http://i.imgur.com/2R2oQ5K.jpg)
+
+![](http://i.imgur.com/m3e9dlL.jpg)
+
+![](http://i.imgur.com/KgugDuT.jpg)

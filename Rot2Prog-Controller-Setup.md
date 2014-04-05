@@ -23,6 +23,8 @@ In the controller's [program simulation](https://github.com/BenningtonCS/Telesco
 
 ![](http://i.imgur.com/6wrLHgA.jpg)
 
+If the controller is not in SPID mode, nothing will happen and the program may hang, as it is unable to communicate with the controller. 
+
 #### Set to Automatic
 
 In order for the computer to be able to communicate with the controller, it must be in automatic mode. To do this (from where we left off in 'Setting to SPID'), you would press the 'F' button until an A shows up on the readout. The readout should look like:

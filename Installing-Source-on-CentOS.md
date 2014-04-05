@@ -5,6 +5,8 @@ $ uname -r
 2.6.32-431.el6.x86_64
 ```
 
+on a machine with an AMD processor.
+
 # MIT Haystack Observatory SRT
 
 The MIT Haystack Observatory SRT [website](http://www.haystack.mit.edu/edu/undergrad/srt) includes the manuals, documentation, and program code. The code base we are looking at, SRT Source Code ver 3, can be found [here](http://www.haystack.mit.edu/edu/undergrad/srt/newsrtsource_ver3.tar.gz).
@@ -27,16 +29,70 @@ $ cd ~
 
 ## Getting project dependencies
 
-From a clean install of CentOS, you will be missing some of the packages needed to run the software. Before you do this though, you need to add your profile to the sudoers file, if you do not already have sudo permissions. To do this:
+From a clean install of CentOS, you will be missing some of the packages needed to run the software. 
+
+#### Getting `sudo` permissions
+
+Before you do this though, you need to add your profile to the sudoers file, if you do not already have sudo permissions. To do this:
 
 ```shell
 $ su
+$ chmod +w /etc/sudoers
 $ gedit /etc/sudoers
 ```
 
+Down by the bottom of the file will be the line:
+
+```
+## Allow root to run any commands anywhere
+root    ALL=(ALL)    ALL
+```
+
+Below this add the line "<username>    ALL=(ALL)    ALL", where <username> is the username logged in to the computer, in our case 'radio telescope'
 
 
+```
+## Allow root to run any commands anywhere
+root    ALL=(ALL)    ALL
+radiotelescope    ALL=(ALL)    ALL
+```
 
+Save the file and exit gedit, then in the terminal, type `exit` to return to your user status:
 
+```shell
+[root@localhost radiotelescope]# exit
+exit
+[radiotelescope@localhost ~]$
+```
 
+Now your user account should have sudo permission, so we can now install package dependencies.
 
+#### Getting dependencies
+
+The packages needed are gtk+2, gcc, and libusb. These can be acquired using the CentOS package manager, `yum`:
+
+```shell
+$ sudo yum install gtk2-devel gcc libusb1-devel
+```
+
+If successful, you should now have all the packages you need to run the software.
+
+## Compiling and running
+
+Now, move into the srtnver3 directory
+
+```shell
+$ cd ~/srtnver3
+```
+
+and run `srtnmake`:
+
+```shell
+$ ./srtnmake
+```
+
+This should complete successfully, but may show some warning messages. Now, to run the software:
+
+```shell
+$ ./srtn
+```

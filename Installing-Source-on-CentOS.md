@@ -96,3 +96,78 @@ This should complete successfully, but may show some warning messages. Now, to r
 ```shell
 $ ./srtn
 ```
+
+### Running with unsimulated dongle
+
+To run with the dongle, receiver simulation must be turned off. To do this, simply
+
+```shell
+$ gedit srt.cat
+```
+
+In the edit window, find the line that says 
+
+```
+SIMULATE RECEIVER
+```
+
+and change it to
+
+```
+*SIMULATE RECEIVER
+```
+
+Save the file and exit gedit. Now, we can run srtn using the dongle with
+
+```shell
+$ sudo ./srtn
+```
+
+And it should work!
+
+_NOTE_: Notice how before to run, it was just `./srtn` and this time it is `sudo ./srtn`. If you try `./srtn` after enabling the dongle you will get a message similar to:
+
+```shell
+$ ./srtn
+Found 1 device(s)
+  0:  ,   SN:  ?????
+Using device 0: ezcap USB 2.0 DVB-T/DAB/FM dongle
+usb_open error -3
+Please fix the device permissions, e.g. by installing the udev rules file rtl-sdr.rules
+Failed to open rtlsdr device #0.
+```
+
+As we see above, it is possible to run srtn without sudo, but to do so, we must do a little extra work in installing the provided udev rules. **A guide to installing the udev rules will be added later.**
+
+
+### Running with unsimulated controller/rotator
+
+To run with the controller/rotator, antenna simulation must be turned off. To do this, simply
+
+```shell
+$ gedit srt.cat
+```
+
+In the edit window, find the line that says 
+
+```
+SIMULATE ANTENNA
+```
+
+and change it to
+
+```
+*SIMULATE ANTENNA
+```
+
+Save the file and exit gedit. Now, we can run srtn using the controller/rotator with
+
+```shell
+$ sudo ./srtn
+```
+
+To test that the rotator works, try manually changing the az or el in-program using the 'azel' button.
+(Note: If the the rotator motion is moving in a direction you do not want it to go, you can press the 'S' button on the controller to stop movement.)
+
+If you are unable to run the program successfully, look at the [controller setup](https://github.com/BenningtonCS/Telescope-2014/wiki/Rot2Prog-Controller-Setup) page to troubleshoot and make sure the controller was set up correctly.
+

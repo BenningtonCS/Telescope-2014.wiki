@@ -1,33 +1,33 @@
 #### 3/4/14 - 3/11/14 
 **Hardware**
-* Build LNA and Feed
-* Test controller and motor with srtn
-* Update wiki with parts pictures and general project info.
+* ~~Build LNA and Feed~~
+* ~~Test controller and motor with srtn~~
+* ~~Update wiki with parts pictures and general project info.~~
 
 **Software**
-* Beef up documentation for code where possible
+* ~~Beef up documentation for code where possible~~
 
 --
 
 #### 3/11/14 - 3/18/14 
 **Hardware**
-* Prep for roof build -> test rotor, figure out dish location, figure out dish construction logistics
+* Prep for roof build -> ~~test rotor~~, figure out dish location, figure out dish construction logistics
 
 **Software**
-* Continue to build up documentation for code where possible
+* ~~Continue to build up documentation for code where possible~~
 
 --
 
 #### 3/18/14 - 3/25/14
 **Hardware**
-* Build Feed 
+* ~~Build Feed~~
 * Test Roof for RF interference once feed is completed (if needed, move to week of 3/25/14)
-* Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement (if needed, move to week of 3/25/14)
-* For placement of dish remember to think about having unblocked trees nearby for calibration, make sure we can drill through roof for cables
+* ~~Request for roof access for Friday 3/21 at 3 pm -- Goal: Test for RF interference and verify telescope placement (if needed, move to week of 3/25/14)~~
+* ~~For placement of dish remember to think about having unblocked trees nearby for calibration, make sure we can drill through roof for cables~~
 
 **Software**
-* Continue documenting code
-* Get rotator to work via USB
+* ~~Continue documenting code~~
+* ~~Get rotator to work via USB~~
 
 
 --
@@ -47,8 +47,8 @@ If tasks from last week complete:
 
 **Software**
 * Make centralized config file(s)
-* Put all constants into a constants file, all files should reference constants file
-* Improve documentation as progress is made
+* ~~Put all constants into a constants file, all files should reference constants file~~
+* ~~Improve documentation as progress is made~~
 * Improve naming conventions
 
 --
@@ -66,12 +66,14 @@ If tasks from last week complete:
 
 **Software**
 * Begin to separate out UI from back-end
-* Improve documentation and all help files
+* ~~Improve documentation and all help files~~
 * Improve naming conventions
 
 --
 
-#### 4/8/14 - 4/15/14
+###REVISED WORK SCHEDULE BELOW
+
+#### 4/8/14 - 4/15/14 (Long Weekend)
 **Hardware**
 
 If tasks from last week not complete:
@@ -83,13 +85,14 @@ If tasks from last week complete:
 * fire it up
 
 **Software**
-* Continue separating back end from UI
-* Clean up srt.cat, make an example file for it which better outlines keywords and keyword usage
 * Improve documentation
-* Improve naming conventions
+    * Clean srt.cat file, document, make examples
+    * Improve help file
+    * Add comments to code, where possible
+* Continue testing on various OS/Architectures, make a table detailing which work, and what they need to work
+* Centralized config file?
+* Assess and start fixing bugs (error handling also) for known issues
 
-Optional tasks:
-* Begin baking in lat/long finder
 
 --
 
@@ -101,10 +104,9 @@ If tasks from last week not complete:
 * fire it up
 
 **Software**
-* Write unit tests for the system
-* Bug fixes
-* Improve documentation
-* Improve naming conventions
+* Continue with bug fixes
+* Continue improving documentation
+* If time, start looking into optional issues (enhancements)
 
 --
 
@@ -114,32 +116,34 @@ If tasks from last week not complete:
 * Full test of telescope capabilities -- make sure full az/el movement is possible, make sure signal is strong enough for observing 
 
 **Software**
-* Write end to end tests for the system
-* Create installer/makefile to build the program
-* Bug fixes and hardware failure handling
-* Improve documentation
-* Improve naming conventions
+* Continue with bug fixes
+* Continue improving documentation
+* If time, start looking into optional issues (enhancements)
+* Create a makefile/installer for srtn so all package dependencies and whatnot are taken care of 
+* Calibration? (dependent on our results from observing?)
 
 --
 
 #### 4/29/14 - 5/6/14
 **Software**
-* Test software on Linux build, ensure stability
-* Add functionality/readability to GUI
-* Fix existing bugs
-* Improve documentation
-* Improve naming conventions
+* Continue with bug fixes
+* Continue improving documentation
+* Separate out logic from GUI
+* Improvements to GUI?
+* Calibration? (dependent on our results from observing?)
 
 --
 
 #### 5/6/14 - 5/13/14
 **Software**
-* Test software on Linux build, ensure stability
-* Build and test for other OSes/Architectures
+* Continue with bug fixes
+* Work on enhancements if time
+* Try to port to other OS'es
 
 --
 
 #### 5/13/14 - 5/20/14
 **Software**
-* Test software on Linux build, ensure stability
-* Build and test for other OSes/Architectures
+* Continue with bug fixes
+* Work on enhancements if time
+* Try to port to other OS'es

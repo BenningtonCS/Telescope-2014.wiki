@@ -1,3 +1,4 @@
+###LNA to Dongle Interface
 
 | Part | Quantity | Manufacturer | Link | Approx. Cost |
 | ---- | -------- | ------------ | ---- | ---------------- |
@@ -16,3 +17,20 @@
 | Breadboard | 1 | Vector Electronics | [here](http://www.digikey.com/product-detail/en/8022/V2018-ND/565947) | $5.75 |
 | DC Jack | 1 | CUI Inc | [here](http://www.digikey.com/product-detail/en/PJ-102B/CP-102B-ND/281307) | $1.00 |
 | F-Type Plug | 1 | Bomar Interconnect/ Winchester Electronics | [here](http://www.digikey.com/product-detail/en/866B509/991-1053-ND/2355591) | $4.16 |
+
+### Feed
+
+| Part | Quantity | Manufacturer | Link | Approx. Cost |
+| ---- | -------- | ------------ | ---- | ---------------- |
+| Ultra Low Noise Amplifier | 1 | Mini-Circuits | [here](http://www.minicircuits.com/pdfs/ZX60-1614LN.pdf) |  |
+| Coaxial Bias-Tee | 1 | Mini-Circuits | [here](http://www.minicircuits.com/pdfs/ZFBT-4R2G-FT+.pdf) |  |
+| Coaxial Cable 086-6SM+ | 1 | Mini-Circuits | [here](http://www.minicircuits.com/pdfs/086-6SM+.pdf) |  |
+| Coaxial Cable 086-4SM+ | 1 | Mini-Circuits | [here](http://www.minicircuits.com/pdfs/086-4SM+.pdf) |  |
+| SMA-F to SMA-F Adapter | 1 | Mini-Circuits | [here](http://www.minicircuits.com/pdfs/SF-SF50+.pdf) |  |
+| SMA-F to Solder Pin Bulkhead Connector | 1 | Emerson Network Power Connectivity Johnson | [here](http://www.digikey.com/product-detail/en/142-0701-491/J998-ND/441078) | $8.06 |
+| SMA-M to SMA-M Right Angle Adapter | 1 |  |  |  |
+| 3M Adhesive Copper Foil Tape | 1 | 3M | [here](http://solutions.3m.com/wps/portal/3M/en_US/Electronics_NA/Electronics/Products/Product_Catalog/%7E/3M-Copper-Foil-Shielding-Tape-1181?N=4294299972+5153906&Nr=AND(hrcy_id%3A0LVGJ7F2TNgs_TPHDKZRKGG_N2RL3FHWVK_GPD0K8BC31gv)&rt=d) |  |
+| 22 Gauge Copper Wire | 1 |  |  |  |
+| Semi-Rigid Coaxial Cable | 1 | Micro-Coax | [here](http://www.cdiweb.com/ProductDetail/UT085AA50085/228831/) | $4.62 |
+| F-Type Male to BNC Female | 1 |  | [here](http://www.cablesforless.com/Adapter-F-Type-Male-To-BNC-Female-P5010C83.aspx) | $0.89 |
+| SMA-M to SMA-M Coupler | 1 | | [here](http://www.radioshack.com/product/index.jsp?productId=3150584) | $7.49 |

@@ -5,6 +5,7 @@ Welcome to the Telescope-2014 wiki!
 ##### Inventory Items
 * [Inventory](https://github.com/BenningtonCS/Telescope-2014/wiki/Inventory)
 * [Parts List](https://github.com/BenningtonCS/Telescope-2014/wiki/Parts-List)
+* [More Detailed Parts List](https://github.com/BenningtonCS/Telescope-2014/wiki/Detailed-Parts-List)
 * [Tool Manifest](https://github.com/BenningtonCS/Telescope-2014/wiki/Tool-Manifest)
 
 ##### Schedule

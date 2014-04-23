@@ -8,7 +8,11 @@ Then we bolted on half of the dish arms which confirmed the accuracy of our cent
 
 ![](http://i.imgur.com/C7U7eXZ.jpg)
 
-Once the ribs are put together and the support rings are in place, we are ready to put on the outer band. To do this, a hammer and tap were used to make dents in the end of the rib and the band
+Once the ribs are put together and the support rings are in place, we are ready to put on the outer band. 
+
+![](https://cloud.githubusercontent.com/assets/1195651/2749830/1940d0f4-c829-11e3-8fd9-1bc3bacb3eee.jpg)
+
+To do this, a hammer and tap were used to make dents in the end of the rib and the band
 
 ![](https://cloud.githubusercontent.com/assets/1195651/2752016/398ab43e-c8fa-11e3-8900-9faeb3357dcc.jpg)
 
@@ -16,9 +20,7 @@ Then, using a power drill, holes were cut in both so they could be lined up and 
 
 ![](https://cloud.githubusercontent.com/assets/1195651/2752017/408f8b4c-c8fa-11e3-8e8b-942a4169ba70.jpg)
 
-This process of tapping, drilling, and riveting was repeated for each of the 12 ribs of the dish. Once complete, we were ready to start putting the mesh on
-
-![](https://cloud.githubusercontent.com/assets/1195651/2749830/1940d0f4-c829-11e3-8fd9-1bc3bacb3eee.jpg)
+This process of tapping, drilling, and riveting was repeated for each of the 12 ribs of the dish. Once complete, we were ready to start putting the mesh on.
 
 Make sure all the ends of the support rings are together. We did not crimp them, since they seemed secure enough so that they would not fall out.
 

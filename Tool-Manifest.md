@@ -18,3 +18,15 @@
     * In Physics Lab tool box
 * Screwdriver
 * Utility Knife
+
+
+### Assembling the Dish
+
+* Hammer
+* Hacksaw
+* Drill + Drill bit
+* Safety Gloves
+* Pliers
+* Handheld Riveter
+* Tin Snips
+* Pen/Marker

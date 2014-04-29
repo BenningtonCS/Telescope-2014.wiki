@@ -42,7 +42,8 @@
 --
 
 * Pics of assembly of dc jack connector to f type coax adapter.
-*Solder middle pin of dc plug connector to perf board. Solder middle pin of f type plug connector to same conductive strip of perf board.
+* Solder middle pin of dc plug connector to perf board. 
+* Solder middle pin of f type plug connector to same conductive strip of perf board.
 ![](http://i.imgur.com/tx4klJV.jpg)
 
 * Under side.

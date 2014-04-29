@@ -26,6 +26,18 @@ Make sure all the ends of the support rings are together. We did not crimp them,
 
 ![](https://cloud.githubusercontent.com/assets/1195651/2749831/208c3308-c829-11e3-9167-fd42ab04ee46.jpg)
 
+Cutting the mesh!
+
+Below are some pictures that detail the mesh cutting process.
+
+![](https://cloud.githubusercontent.com/assets/6720902/2824251/d6f33622-cf2d-11e3-9084-ab10ec917489.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6720902/2824255/e815f908-cf2d-11e3-9e0b-0a9c07239918.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6720902/2824259/efd23594-cf2d-11e3-982a-53bac77faaa1.jpg)
+
+![](https://cloud.githubusercontent.com/assets/6720902/2824262/f8ba10aa-cf2d-11e3-8744-4b453b7b623b.jpg)
+
 After the Mesh was cut to specifications, it was laid out on the skeleton of the dish, to make sure there was enough material and it would come together properly
 
 ![](https://cloud.githubusercontent.com/assets/1195651/2752008/0d11b6be-c8fa-11e3-9987-bdbcdec81e3c.jpg)

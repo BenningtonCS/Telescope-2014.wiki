@@ -23,15 +23,15 @@
 
 | Tool | Description |
 | --- | --- |
-| Soldering iron + solder | soldering copper wire, ska connector |
+| Soldering iron + solder | soldering components as specified by Haystack documentation |
 | Wire cutter/ strippers | cutting 22 gauge copper wire |
 | Screwdriver | assembling box of LNA |
 | Labeler | labeling LNA |
 | Hacksaw | cutting styrofoam |
 | Metric measuring tape | measuring styrofoam, and helix position |
 | Drill press and 1/4" bit | drilling hole into styrofoam, LNA baseplate, cake pan, pc board |
-| X-acto knife | cutting copper wire |
-| Straight edge | cutting copper wire |
+| X-acto knife | cutting copper tape |
+| Straight edge | cutting copper tape |
 | Marker | marking position of helix |
 
 ### Assembling the Dish
@@ -39,11 +39,11 @@
 | Tool | Description |
 | --- | --- |
 | Socket wrench set | bolting arms onto center |
-| Hammer and tap | marking ends of arms |
-| Handheld Riveter/ rivets | riveting the strips over mesh on the arms. |
+| Hammer and tap | marking ends of arms and outer band to make drilling holes easier |
+| Handheld Riveter/ rivets | riveting the outer band and strips over mesh on the arms. |
 | Hacksaw | |
-| Power drill + Drill bit | drilling holes to connect outer band with arms |
+| Power drill + Drill bit | drilling holes to place rivets connecting outerband, mesh, strips, and dish arms |
 | Safety Gloves | for your fingers |
-| Pliers | |
+| Pliers | Useful for bending mesh when wrapping around edge |
 | Tin Snips | cutting mesh |
-| Pen/Marker | |
+| Pen/Marker | mark hole locations pre-drilling |

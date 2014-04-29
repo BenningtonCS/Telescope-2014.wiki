@@ -41,5 +41,13 @@
 
 --
 
+* Pics of assembly of dc plug to f type coax adapter.
+![](http://i.imgur.com/tx4klJV.jpg)
+
+![](http://i.imgur.com/jqLDTE8.jpg)
+
+![](http://i.imgur.com/B43ugGv.jpg)
+
+--
 
 ## Fin

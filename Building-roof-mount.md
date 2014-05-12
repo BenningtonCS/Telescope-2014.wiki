@@ -4,7 +4,7 @@ Working model for attaching the telescope mount to the side of a clearstory stru
 We would attach brackets from the angle iron to the wall. This would look similar to the attachment method used on the existing antennae that occupies the other other corner of the clearstory.
 ![](https://camo.githubusercontent.com/1248e29243a0156e17764af726dd0286452fe577/687474703a2f2f692e696d6775722e636f6d2f575350647362482e6a7067)
 ![](https://camo.githubusercontent.com/1248e29243a0156e17764af726dd0286452fe577/687474703a2f2f692e696d6775722e636f6d2f575350647362482e6a7067)
-
+![](https://dl-web.dropbox.com/get/Camera%20Uploads/2014-04-29%2001.51.42.jpg?_subject_uid=184636196&w=AACoaKGu4pITI1HYNL-hUbcjOZT0iR8GEOegDtnqJUtK_Q)
 #Process:
 
 Cut base, pipe, and angle iron to the right size.

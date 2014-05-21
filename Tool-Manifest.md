@@ -47,3 +47,11 @@
 | Pliers | Useful for bending mesh when wrapping around edge |
 | Tin Snips | cutting mesh |
 | Pen/Marker | mark hole locations pre-drilling |
+
+### Building the Mount
+
+
+### Attaching Arms
+
+
+### Mounting Dish

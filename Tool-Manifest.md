@@ -49,7 +49,12 @@
 | Pen/Marker | mark hole locations pre-drilling |
 
 ### Building the Mount
-
+| Safety glasses| 
+| Welding Gloves|
+| Welding helmets|
+| MIG welder| For welding all the components together|
+| Grinders with various heads| a steel brush head for cleaning surfaces to be welded and a carbide head for fabrication|
+|Hydraulic metal Band saw| For cutting the pipe|
 
 ### Attaching Arms
 

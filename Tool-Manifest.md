@@ -41,7 +41,7 @@
 | Socket wrench set | bolting arms onto center |
 | Hammer and tap | marking ends of arms and outer band to make drilling holes easier |
 | Handheld Riveter/ rivets | riveting the outer band and strips over mesh on the arms. |
-| Hacksaw | |
+| Hacksaw | 
 | Power drill + Drill bit | drilling holes to place rivets connecting outerband, mesh, strips, and dish arms |
 | Safety Gloves | for your fingers |
 | Pliers | Useful for bending mesh when wrapping around edge |
@@ -49,14 +49,23 @@
 | Pen/Marker | mark hole locations pre-drilling |
 
 ### Building the Mount
-| Safety glasses| 
-| Welding Gloves|
-| Welding helmets|
-| MIG welder| For welding all the components together|
-| Grinders with various heads| a steel brush head for cleaning surfaces to be welded and a carbide head for fabrication|
-|Hydraulic metal Band saw| For cutting the pipe|
+
+| Safety glasses | 
+| Welding Gloves |
+| Welding helmets |
+| MIG welder | For welding all the components together |
+| Grinders with various heads | a steel brush head for cleaning surfaces to be welded and a carbide head for fabrication |
+| Hydraulic metal Band saw | For cutting the pipe |
+| Plasma Cutter | For cutting steel sheeting |
+| C Clamps | For holding components while welding |
+| Large roofing square | Useful for making sure things are perpendicular |
+
 
 ### Attaching Arms
 
 
 ### Mounting Dish
+
+| Tools | Description |
+| --- | --- |
+| Socket Wrench + socket set | For bolting the rotor to the mount and the dish to the rotor |

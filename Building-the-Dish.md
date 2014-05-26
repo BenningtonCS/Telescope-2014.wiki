@@ -32,6 +32,8 @@ Below are some pictures that detail the mesh cutting process.
 
 ![](https://cloud.githubusercontent.com/assets/6720902/2824251/d6f33622-cf2d-11e3-9084-ab10ec917489.jpg)
 
+We used electric tape as a guide for cutting the mesh with tin snips.
+
 ![](https://cloud.githubusercontent.com/assets/6720902/2824255/e815f908-cf2d-11e3-9e0b-0a9c07239918.jpg)
 
 ![](https://cloud.githubusercontent.com/assets/6720902/2824259/efd23594-cf2d-11e3-982a-53bac77faaa1.jpg)

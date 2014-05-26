@@ -18,7 +18,7 @@
 | DC Jack | 1 | CUI Inc | [here](http://www.digikey.com/product-detail/en/PJ-102B/CP-102B-ND/281307) | $1.00 |
 | F-Type Plug | 1 | Bomar Interconnect/ Winchester Electronics | [here](http://www.digikey.com/product-detail/en/866B509/991-1053-ND/2355591) | $4.16 |
 
-### Feed
+### Feed And LNA
 
 | Part | Quantity | Manufacturer | Link | Approx. Cost |
 | ---- | -------- | ------------ | ---- | ---------------- |

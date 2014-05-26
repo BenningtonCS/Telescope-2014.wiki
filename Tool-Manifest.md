@@ -50,6 +50,8 @@
 
 ### Building the Mount
 
+| Tool | Description |
+| --- | --- |
 | Safety glasses | 
 | Welding Gloves |
 | Welding helmets |

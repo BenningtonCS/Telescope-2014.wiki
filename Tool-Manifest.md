@@ -52,9 +52,10 @@
 
 | Tool | Description |
 | --- | --- |
-| Safety glasses | 
-| Welding Gloves |
-| Welding helmets |
+| Safety glasses | Eye protection for grinding |
+| Welding Gloves | Hand protection |
+| Welding helmets | Eye protection |
+| Respirators | To mitigate inhalation of steel dust |
 | MIG welder | For welding all the components together |
 | Grinders with various heads | a steel brush head for cleaning surfaces to be welded and a carbide head for fabrication |
 | Hydraulic metal Band saw | For cutting the pipe |
@@ -78,3 +79,4 @@
 | --- | --- |
 | Socket Wrench + socket set | For bolting the rotor to the mount and the dish to the rotor |
 | Ladder | Somewhere to stand while tightening fasteners |
+| Tap and die | For minor adjustments to mounting plate if customized holes are required |

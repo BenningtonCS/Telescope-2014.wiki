@@ -47,6 +47,7 @@
 | Pliers | Useful for bending mesh when wrapping around edge |
 | Tin Snips | cutting mesh |
 | Pen/Marker | mark hole locations pre-drilling |
+| Electric Tape | To make guides for cutting mesh |
 
 ### Building the Mount
 

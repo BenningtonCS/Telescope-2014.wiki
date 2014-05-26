@@ -64,10 +64,17 @@
 
 
 ### Attaching Arms
-
+| Tool | Description |
+| --- | --- |
+| Rivet gun | For attaching cake pan receiver to arms |
+| Band Saw | For making custom L brackets to attach cake pan to dish arms |
+| Drill Press | For making custom L brackets to attach cake pan to dish arms |
+| 5mm crescent wrench | For tightening arm to dish fasteners |
+| Flexible tape measure | For spacing arms evenly around a dish |
 
 ### Mounting Dish
 
-| Tools | Description |
+| Tool | Description |
 | --- | --- |
 | Socket Wrench + socket set | For bolting the rotor to the mount and the dish to the rotor |
+| Ladder | Somewhere to stand while tightening fasteners |

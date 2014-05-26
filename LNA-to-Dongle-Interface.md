@@ -10,10 +10,14 @@
 * 1 SMA-M to BNC-M adapter
 * 1 SMA-F to BNC-M adapter
 * 5 F-type plug to BNC-M adapters
+* Perf board/breadboard
+* 22-gauge copper wire
+* DC-Barrel jack connector
+* Right-angle F-type plug connector
 
 ### Building DC Barrel Jack to F-Type Plug Connector
 
-* Assemble the perf board/breadboard, dc barrel jack connector, and F-type plug connector
+* Assemble the perf board/breadboard, dc barrel jack connector, F-type plug connector, and copper wire.
 * Solder middle pin of dc plug connector to perf board. 
 * Solder middle pin of f type plug connector to same conductive strip of perf board.
 ![](http://i.imgur.com/tx4klJV.jpg)

@@ -37,7 +37,7 @@
 
 ###Mount 
 | Part | all parts are free scrap metal |
-| --- | 
+| --- | --- |
 | 1/4" (3' x 2') cold rolled steel plate |
 | 2 1/2" (11') long steel pipe |
 | 1/8" 2" (6') angle iron |

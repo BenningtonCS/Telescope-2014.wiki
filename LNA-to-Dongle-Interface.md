@@ -1,6 +1,17 @@
 ![](https://cloud.githubusercontent.com/assets/1195651/2720629/1302dd4a-c572-11e3-9fc1-7aed415da708.jpg)
 
-## Building DC Barrel Jack to F-Type Plug Connector
+## Assembly of Interface
+
+### Parts Needed
+* 4 BNC jack (female) to BNC jack patch cables
+* Line Amp
+* Power Injector
+* (DIY) DC plug (male) to F-type Plug adapter
+* 1 SMA-M to BNC-M adapter
+* 1 SMA-F to BNC-M adapter
+* 5 F-type plug to BNC-M adapters
+
+### Building DC Barrel Jack to F-Type Plug Connector
 
 * Assemble the perf board/breadboard, dc barrel jack connector, and F-type plug connector
 * Solder middle pin of dc plug connector to perf board. 
@@ -13,16 +24,6 @@
 * Solder ground pin on dc jack connector directly to one of the ground pins on the f type plug connector.
 ![](http://i.imgur.com/B43ugGv.jpg)
 
-## Assembly of Interface
-
-### Parts Needed
-* 4 BNC jack (female) to BNC jack patch cables
-* Line Amp
-* Power Injector
-* (DIY) DC plug (male) to F-type Plug adapter
-* 1 SMA-M to BNC-M adapter
-* 1 SMA-F to BNC-M adapter
-* 5 F-type plug to BNC-M adapters
 
 ### Assembly
 * Attach one F type plug to BNC-M adapter to one end of one of the patch cables.

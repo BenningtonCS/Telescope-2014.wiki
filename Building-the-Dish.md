@@ -71,3 +71,7 @@ It was then wrapped around the band
 And secured using zipties (~ 4 zipties per section * 12 sections = ~ 48 zipties)
 
 ![](https://cloud.githubusercontent.com/assets/1195651/2765740/c4cfaa26-ca27-11e3-80a2-be10ee59a48d.jpg)
+
+A wild Chernoh appeared!
+
+![](http://i.imgur.com/KdJPbwP.jpg)

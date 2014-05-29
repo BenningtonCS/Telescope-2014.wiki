@@ -34,6 +34,13 @@
 | Semi-Rigid Coaxial Cable | 1 | Micro-Coax | [here](http://www.cdiweb.com/ProductDetail/UT085AA50085/228831/) | $4.62 |
 | F-Type Male to BNC Female | 1 |  | [here](http://www.cablesforless.com/Adapter-F-Type-Male-To-BNC-Female-P5010C83.aspx) | $0.89 |
 | SMA-M to SMA-M Coupler | 1 | | [here](http://www.radioshack.com/product/index.jsp?productId=3150584) | $7.49 |
+| Cap Screw 1/4-20x3.25" | quantity not specified | | | |
+| Lock Washers 6-32 | 4 | | | |
+| Machine Screws, 6-32x1/2" | 2 | | | |
+| Machine Screws, 6-32X1" | 4 | | | |
+| Nuts 6-32 | 14 | | | |
+| Nuts 1/4-20 | 1 | | | |
+| Washers 1/4" | 4 | | | |
 
 ###Mount 
 | Part | all parts are free scrap metal |

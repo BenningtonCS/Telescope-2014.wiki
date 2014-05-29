@@ -34,6 +34,8 @@
 | Semi-Rigid Coaxial Cable | 1 | Micro-Coax | [here](http://www.cdiweb.com/ProductDetail/UT085AA50085/228831/) | $4.62 |
 | F-Type Male to BNC Female | 1 |  | [here](http://www.cablesforless.com/Adapter-F-Type-Male-To-BNC-Female-P5010C83.aspx) | $0.89 |
 | SMA-M to SMA-M Coupler | 1 | | [here](http://www.radioshack.com/product/index.jsp?productId=3150584) | $7.49 |
+| DC Barrel Jack connector | 1 | | [here](http://www.digikey.com/product-detail/en/PJ-102A/CP-102A-ND/275425) or your local radioshack | $1.00 |
+| F-type plug connector | 1 | | [here](http://www.digikey.com/product-detail/en/866B509/991-1053-ND/2355591) | $4.16 |
 | Cap Screw 1/4-20x3.25" | quantity not specified | | | |
 | Lock Washers 6-32 | 4 | | | |
 | Machine Screws, 6-32x1/2" | 2 | | | |
@@ -41,6 +43,11 @@
 | Nuts 6-32 | 14 | | | |
 | Nuts 1/4-20 | 1 | | | |
 | Washers 1/4" | 4 | | | |
+| Styrofoam Rod 2.5" x 24" | 1 | | link on where to get this...? | |
+| Cake Pan 7"x3" | 1 | | Your local grocer or baking supply store | |
+| O-rings 7/32" inner diameter | 2 | | | |
+| O-rings 1/4" inner diameter | 2 | | | |
+
 
 ###Mount 
 | Part | all parts are free scrap metal |

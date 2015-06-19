@@ -33,7 +33,7 @@ Welcome to the Telescope-2014 wiki!
 * [Building the Dish](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-Dish)
 * [Building the Roof Mount](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-roof-mount)
 
-##### Usage Procedures
+##### Telescope Usage Procedures
 * [Using and Editing the SRTN Software](https://github.com/BenningtonCS/Telescope-2014/wiki/Using-and-Modifying-the-SRTN-Sofware)
 * [Calibrating The Telescope](https://github.com/BenningtonCS/Telescope-2014/wiki/Calibrating-the-Telescope)
 

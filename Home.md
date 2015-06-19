@@ -34,8 +34,7 @@ Welcome to the Telescope-2014 wiki!
 * [Building the Roof Mount](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-roof-mount)
 
 ##### Usage Procedures
-* Starting Up SRTN
-* Editing SRTN
+* [Using and Editing the SRTN Software](https://github.com/BenningtonCS/Telescope-2014/wiki/Using-and-Modifying-the-SRTN-Sofware)
 * Calibrating the Telescope Outside of SRTN
 * Calibrating the Telescope Within the Telescope
 

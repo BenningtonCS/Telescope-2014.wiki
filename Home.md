@@ -33,6 +33,12 @@ Welcome to the Telescope-2014 wiki!
 * [Building the Dish](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-the-Dish)
 * [Building the Roof Mount](https://github.com/BenningtonCS/Telescope-2014/wiki/Building-roof-mount)
 
+#### Usage Procedures
+* Starting Up SRTN
+* Editing SRTN
+* Calibrating the Telescope Outside of SRTN
+* Calibrating the Telescope Within the Telescope
+
 ## Additional Resources
 
 MIT Haystack [SRT website.](http://www.haystack.mit.edu/edu/undergrad/srt/)

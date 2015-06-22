@@ -86,10 +86,10 @@ freq frequency [bandwidth]num
 Note that 25_point scan runs only once while beamswitch until next cmd  
 For example:  
 
-:  Sun
-:60
-:600 Sun n
-:  stow
+:  Sun  
+:60  
+:600 Sun n  
+:  stow  
 
 goes to the sun,waits 60 seconds,does 25 point  
 and after 600 seconds goes to stow.  

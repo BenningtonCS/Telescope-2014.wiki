@@ -49,10 +49,15 @@ Results of the bmsw observation appear in the left (red) spectral plot window. (
 and enter the offsets in the command entry box. 
 
 #### record
-* Record - click on record to start and stop
+* Record - click on record to start and stop  
 RECORD 10 SPEC in srt.cat sets interval to 10 averaging periods where SPEC
-records spectrum. Without the keyword SPEC on the power is recorded. (Taken from srtn [the c version] help file).
-
+records spectrum. Without the keyword SPEC on the power is recorded. (Taken from srtn [the c version] help file).  
+From MIT SRT Software manual:  
+Toggles output file recording on and off. Output data files are labeled in the
+form:  
+ yydddhh.rad  
+Record also allows the user to enter a filename.
+ 
 #### cmdfl
 * Allows you to input a command file that you've written (that has the suffix .cmd) to tell SRTN to execute a series of commands seamlessly, rather than inputting every command manually. The following are instructions from the c version of the SRTN help file.
 

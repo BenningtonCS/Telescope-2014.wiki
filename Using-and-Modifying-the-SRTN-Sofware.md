@@ -1,4 +1,4 @@
-## Basic Usage (Running SRTN, Pointing Telescope)
+### Basic Usage (Running SRTN, Pointing Telescope)
 -	To run srtn, first cd to the directory it is located, which is srtnver3. Then, turn on the rotor controller and make sure it is in AUTO mode, signified by an A in the leftmost display window on the controller. If it is not already in AUTO mode, push the F button until you see an A. Once the controller is on, execute the command ./srtn to run the program.
 -	The srt.cat file is the closest thing srtn has to a config file. Within srt.cat, one may change the tuning of the telescope, the system temperature, the latitude/longitude coordinates, and a host of other variables (that I do not recommend changing).
 -	In srt.cat, the keyword for frequency is FREQUENCY, the keyword for lat/long coordinates is STATION, and the keyword for system temperature is TSYS.

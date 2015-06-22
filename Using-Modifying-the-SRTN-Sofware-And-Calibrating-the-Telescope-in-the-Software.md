@@ -99,3 +99,33 @@ and otherwise there is a space before the command.
  A command file can be checked by running in simulate mode  -see help on cmdline options
 another name for a command file can be entered by clicking
 on the text area.
+
+#### cal
+* This is the button that carries out the in-software calibration. It is recommended that any SRT user do this every time they fire up the telescope.  
+Basic Procedure:  
+Point telescope at tree or absorber. (In our case, it will most likely be an absorber since there is an awful lot of noise from the roof wen pointing the telescope at the horizon).  
+Hit the cal button and let it do its magic.  
+This is nearly everything that is said in the c version of the SRTN software help file, which has been reproduced below.
+
+Calibration - various modes are available. Enter desired mode
+in srt.cat file using CALMODE keyword. Suggest CALMODE 2 or 3.
+The basic method is to get the system temperature from the "Y-factor"
+
+   Y-factor = power_on_hot_load / power_on_cold_load  
+                = (tsys + hot_temperature) / (tsys + cold_temperature)
+
+   solving   tsys = (hot_temperature - y*cold_temperature) / (y-1)
+
+   power_on_hot_load  = with absorber over the feed  or pointing at the trees  
+   power_on_cold_load = looking at cold sky  
+   hot_temperature = ambient ~ 290 K  
+   cold_temperature = 3 K from CMB  
+
+Since the LNA noise temperature is very stable it is not really necessary
+to get the system temperature every time you point the telescope. What is
+needed is to get the power looking at an absorber or pointing at the trees fairly
+frequently and the the gain of the LNA + amplifiers + dongle change with time.
+CALMODE 3 is appropriate if you can point at the trees. In this case just click
+on cal and the software will divide by a reference spectrum and convert the power to kelvin
+assuming the power while still pointed at the trees corresponds to Tsys + Tcal. CALMODE 2 does the same by waits for the operator to hit enter when the absorber
+has been placed over the feed.

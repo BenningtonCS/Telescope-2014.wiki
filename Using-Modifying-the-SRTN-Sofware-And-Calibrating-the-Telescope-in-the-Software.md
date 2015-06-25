@@ -8,7 +8,7 @@
 ### Making Edits
 -	To modify the srt.cat file on the machine in the physics stockroom, you will need to know a little about the text editor vi. To open a file in vi, cd into the directory of the file you want to edit, and execute a command like vi srt.cat. vi initially opens in command mode, which does not allow edits. To edit the file, press i to enter insert mode. Once you are done editing your file, press esc to exit insert mode. Then, enter :w to write (save) your file, and then :q to quit out of vi.  Before you relaunch srtn, you must recompile the software by executing the command ./srtnmake. It will take a few seconds, so don’t freak out when your command line disappears for a bit. Once it does reappear, you are ready to launch srtn with your new edits.
 -	The srt.cat file is the closest thing srtn has to a config file. Within srt.cat, one may change the tuning of the telescope, the system temperature, the latitude/longitude coordinates, and a host of other variables (that I do not recommend changing).
--	In srt.cat, the keyword for frequency is FREQUENCY, the keyword for lat/long coordinates is STATION, and the keyword for system temperature is TSYS.
+-	In srt.cat, the keyword for frequency is FREQUENCY, the keyword for lat/long coordinates is STATION, and the keyword for system temperature is TSYS. A full description of srt.cat keywords and what they're for can be found in the srt.hlp file.
 
 ### The Command Buttons of SRTN (top of the window) and What They Do
 #### Clear

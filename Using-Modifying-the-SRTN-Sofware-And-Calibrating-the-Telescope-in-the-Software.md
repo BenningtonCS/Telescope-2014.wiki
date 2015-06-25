@@ -109,3 +109,5 @@ on the text area."
 
 #### cal
 * This button runs the automated calibration procedure. We want "CALMODE 20" in the srt.cat file for the procedure with an absorber. When you hit cal, a text box will pop up in srtn that says "place absorber enter." When you have placed an absorber in front of the feed, hit enter. When data starts to flow again, the procedure is over.
+
+* Refer to the page "Calibrating the Telescope" for the true calibration procedure. The automated procedure is but one part of a larger scheme. 

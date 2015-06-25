@@ -1,13 +1,15 @@
-#### Hardware Calibration Instructions
+#### Intro level: bandpass only
+Usually I'm just having them measure galactic rotation or the antenna beam width on the Sun, neither of which requires a precise Tsys calibration. But galactic rotation does require a good bandpass calibration. For this I just have them use the automated routine, which does bandpass beautifully (but not Tsys, as far as I can tell). The procedure is:
+1) Point the telescope at a patch of blank sky. Usually about 45 degrees altitude in the north works pretty well. 
+2) Hit the "cal" button on the software interface. It will say "Place absorber enter:"
+3) Place the absorber in front of the receiver. I have an "absorber on a stick" that a student actually just goes out and holds in front of the receiver, making sure that as much of the antenna coil is covered as possible. 
+4) When the absorber is in place, have another student hit "enter." This will start the calibration. As soon as it starts recording data, you're good to go. If you're still pointed at blank sky (sometimes you have to move the antenna down to the horizon so that the student with the absorber can reach the receiver), the bandpass should now look flat, modulo some RFI.
 
--	If you have built a new component for the telescope, or if it hasn’t been calibrated in a while, you’ll want to give it a tune-up. The idea is to calculate what the telescope’s system temperature is and correct for the noise that comes with that temperature.
--	First, make sure the telescope is tuned to the H1 line, 1420.406 MHz.
--	Then, you need to measure the power output of the system when the telescope is pointed at a bush/tree/absorber that you know the temperature of (assumed to usually be around 290 K).
--	To measure the power output, get out the spectrum analyzer and attach a male SMA to male BNC cable to it. Open up the dongle interface box and attach the BNC end of the cable to the cable that feeds into the dongle (you will need to remove the adapter that allows the cable to be plugged into the dongle). 
--	Turn on the spectrum analyzer and press “2” to set it to scan the 1-2 GHz range. As the spectrum analyzer is scanning, you will see little bars pop up in the 1400 MHz range. The big number towards the top of the screen is the signal strength, measured in dBm (decibel-milliwatts). Record the value of this number when the telescope is pointed at your absorber/tree and when it is pointed at the empty sky.
--	Convert your data from dBm to watts (you can find a converter on the internet).
--	Now you must calculate the y-factor, which is just the ratio between the power on a hot load (absorber/tree) and the power on a cold load (empty sky).    y = PH/PL , where PH  is power on a hot load, and PL is power on a cold load.
--	Once you have gotten a y-factor (which should be a number greater than 1), you can then calculate Tsys : Tsys = (TH – TLy)/(y – 1), where TH is the temperature of your absorber/tree (usually assumed to be around 290 K), and TL is the temperature of empty sky, assumed to be 3K.
--	Once you have calculated your new Tsys ,, change the TSYS variable in srt.cat to your new value.
+#### Advanced level: bandpass and Tsys
+This is what I have students do if we actually care about measuring antenna temperatures -- for example, if we're trying to measure the brightness temperature of the Sun or Moon, or doing an aperture efficiency calculation on Cas A. 
+1) First, do the bandpass calibration using the automated routine as described above. 
+2) Then, move the antenna to a blank patch of sky, preferably at the altitude of the object you're planning to observe (for stability of measurements). Record the power output (I think this number is displayed below the middle of the three spectral window plots). This will be our "cold load" measurement P_cold, and we generally assume that blank sky is 3K. (It is, of course, possible to do a sky dip and measure the atmospheric opacity to calculate the sky contribution, but I haven't found it necessary to bother.) 
+3) Then, place the absorber in front of the receiver and record the total power measurement. This will be our "hot load" measurement P_hot, and we generally either have a thermometer recording ambient temperature, or look up the current ambient temperature on the NOAA website. 
+4) Once you have hot and cold load measurements, you can do a Y-factor calculation to get Tsys. Specifically, if Y = P_hot / P_cold, then Tsys = (T_h - Y*T_c) / (Y-1), where T_h is the hot load temperature (the ambient temperature on the thermometer), and T_c is the cold load temperature (3K). From this, you can also derive a gain factor to apply to any future power measurement to turn the power from the telescope into an antenna temperature. For example, P_hot = G * (Tsys + T_h) allows you to calculate G, and then you can generalize so that P = G * (Tsys + Tant) to turn any power measurement P into an antenna temperature Tant.
 
-#### Software (within SRTN) Calibration Instructions
+^^The above was taken from an email sent from Meredith the SRT Hero at Wesleyan.

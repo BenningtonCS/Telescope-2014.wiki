@@ -61,7 +61,7 @@ Record also allows the user to enter a filename.
 #### cmdfl
 * Allows you to input a command file that you've written (that has the suffix .cmd) to tell SRTN to execute a series of commands seamlessly, rather than inputting every command manually. The following are instructions from the c version of the SRTN help file.
 
-Command file rules:
+"Command file rules:
 (default filename srt.cmd)
 
 1] reads one line at a time skipping blank lines, and lines which start with * and lines with past times
@@ -103,7 +103,9 @@ and otherwise there is a space before the command.
 
  A command file can be checked by running in simulate mode  -see help on cmdline options
 another name for a command file can be entered by clicking
-on the text area.
+on the text area."
+
+* To run a command file other than the stock command file, write your command file in a text editor, and save it as a .txt file, NOT a .cmd file. Then go into srt.cat and on one line write "COMMAND yourcommandfile.txt" and recompile srtn with ./srtnmake. The command file will be executed automatically when you run srtn.
 
 #### cal
 * This is the button that carries out the in-software calibration. It is recommended that any SRT user do this every time they fire up the telescope.  

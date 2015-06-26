@@ -90,3 +90,4 @@ Thus ends the MIT documentation, outside of what's in the helpfile, of how to wr
 * For our version of SRTN, you must save your command files with a .txt suffix.
 * In our version of SRTN, we do not have an input text box to execute command files from within SRTN. Instead, you must write your command file, go into srt.cat and add a line like "COMMAND mycommandfile.txt" if you want SRTN to execute any command file that isn't the stock command file. This command file _will be excuted automatically_ when you run SRTN with your new command line in srt.cat, so be prepared.
 * A "wait" time command using LST does not work for an as-of-yet-unknown reason. Use UT to initiate a wait time command instead.
+* even if you assign a filename to the output file, like ": record myfile.rad," the data doesn't actually get put into myfile.rad. It instead gets put into a generically named output file. myfile.rad gets created, but nothing gets put in it. Working on why this is happening.

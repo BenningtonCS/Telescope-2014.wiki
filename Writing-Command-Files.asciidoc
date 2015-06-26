@@ -15,17 +15,25 @@ Comments: Start with an asterisk and can be any text the user wishes.
 
 Instruction: The line must start with a time mark (either UT or LST) or a colon.  
 For Example:  
+
+----
 2005:148:00:00:00 radec 23:00:00 06:50:00 (yyyy:ddd:hh:mm:ss (UT))  
 LST:06:00:00 (LST:hh:mm:ss)  
 :120 azel 120 30 (sss azel position) 
- 
+
+----
+
 Rules:  
+
+----
 : cmd /execute the command and proceed to the next line  
 :120 cmd /execute the command and wait 120 seconds, taking data, before
         proceeding to the next line in the schedule  
 :120 /wait 120 seconds, taking data, before proceeding to the next
     line. This is a convenient way of increasing the radiometer
    integration to more than one scan.  
+
+----
 
 Note: There is NO space allowed between the colon and a time “wait” command  
 LST:06:00:00 /wait until LST 06:00:00, taking data, before proceeding to the
@@ -40,6 +48,7 @@ calibrate the receiver, set the observing frequency center and frequency scan an
 spectral line observations for ten points along the equator. Note: Allow a space between the colon
 and the command.  
 
+----
 : record rotation.rad  /(Start data recording of file rotation.rad)  
 : galactic 206 20      /(unstow and move to calibration position)  
 : freq 1419            /(Off-hydrogen calibration frequency)  
@@ -60,6 +69,8 @@ and the command.
 : galactic 245 0  
 : galactic 250 0  
 : roff                 /(End data recording)  
+
+----
  
 If this input command file were named galactic.cmd, the user could initiate this observation by
 clicking in the command text box:

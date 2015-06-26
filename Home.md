@@ -36,6 +36,7 @@ Welcome to the Telescope-2014 wiki!
 ##### Telescope Usage Procedures
 * [Using and Modifying the SRTN Software](https://github.com/BenningtonCS/Telescope-2014/wiki/Using-and-Modifying-the-SRTN-Sofware)
 * [Calibrating The Telescope](https://github.com/BenningtonCS/Telescope-2014/wiki/Calibrating-the-Telescope)
+* [Writing Command Files](https://github.com/BenningtonCS/Telescope-2014/wiki/Writing-Command-Files)
 
 ## Additional Resources
 

@@ -35,12 +35,15 @@ Rules:
 
 ----
 
-Note: There is NO space allowed between the colon and a time “wait” command  
+Note: There is NO space allowed between the colon and a time “wait” command 
+
+---- 
 LST:06:00:00 /wait until LST 06:00:00, taking data, before proceeding to the
             next line  
 2005:148:00:00:00 /wait until UT= yyyy:ddd:hh:mm:ss, before proceeding to the
                  next line  
 
+----
 Example Set: Instructions can be set in order to perform an observation. The following set of
 instructions will command the SRT to take 1420.4 MHz hydrogen spectra in 5 degree spacing
 along a section of the galactic equator. The user must start data recording, unstow the telescope,

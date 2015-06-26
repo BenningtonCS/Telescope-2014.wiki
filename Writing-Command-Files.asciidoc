@@ -25,23 +25,26 @@ Rules:
         proceeding to the next line in the schedule  
 :120 /wait 120 seconds, taking data, before proceeding to the next
     line. This is a convenient way of increasing the radiometer
-   integration to more than one scan  
+   integration to more than one scan.  
+
 Note: There is NO space allowed between the colon and a time “wait” command  
 LST:06:00:00 /wait until LST 06:00:00, taking data, before proceeding to the
             next line  
 2005:148:00:00:00 /wait until UT= yyyy:ddd:hh:mm:ss, before proceeding to the
                  next line  
+
 Example Set: Instructions can be set in order to perform an observation. The following set of
 instructions will command the SRT to take 1420.4 MHz hydrogen spectra in 5 degree spacing
 along a section of the galactic equator. The user must start data recording, unstow the telescope,
 calibrate the receiver, set the observing frequency center and frequency scan and then repeat the
 spectral line observations for ten points along the equator. Note: Allow a space between the colon
 and the command.  
+
 : record rotation.rad  /(Start data recording of file rotation.rad)  
 : galactic 206 20      /(unstow and move to calibration position)  
-: freq 1419            /(Off-hydrogen calibration frequency)
+: freq 1419            /(Off-hydrogen calibration frequency)  
 : calibrate  
-: freq 1420.4 4        /(Set center frequency mode 4)
+: freq 1420.4 4        /(Set center frequency mode 4)  
 : galactic 205 0       /(Move to first data point)  
 : galactic 210 0       /(Next point)  
 : galactic 215 0       

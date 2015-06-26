@@ -71,5 +71,5 @@ Thus ends the MIT documentation, outside of what's in the helpfile, of how to wr
 
 ##### Command File Quirks That Nobody Told You About
 * For our version of SRTN, you must save your command files with a .txt suffix.
-* In our version of SRTN, we do not have an input text box to execute command files from within SRTN. Instead, you must write your command file, go into srt.cat and add a line like "COMMAND mycommandfile.txt" if you want SRTN to execute any command file that isn't the stock command file. This command file will be excuted automatically when you run SRTN with your new command line in srt.cat, so be prepared.
+* In our version of SRTN, we do not have an input text box to execute command files from within SRTN. Instead, you must write your command file, go into srt.cat and add a line like "COMMAND mycommandfile.txt" if you want SRTN to execute any command file that isn't the stock command file. This command file _will be excuted automatically_ when you run SRTN with your new command line in srt.cat, so be prepared.
 * A "wait" time command using LST does not work for an as-of-yet-unknown reason. Use UT to initiate a wait time command instead.

@@ -30,3 +30,5 @@ This is what I have students do if we actually care about measuring antenna temp
 
 
 ^^The above was taken from an email sent from Meredith the SRT Hero at Wesleyan.
+
+If you are doing the advanced calibration, once you get your new TSYS value, you'll have to exit out of SRTN, go into the srt.cat file and input a TSYS line like ```TSYS 178```, and comment out the other Tsys's with ```*```.

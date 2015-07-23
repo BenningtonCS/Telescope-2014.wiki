@@ -33,3 +33,6 @@ to view the help for the scripts, use the -h or --help flags
 ```
 $ python spectrum_parse.py -h
 ```
+
+
+The ```meta_parse``` script lists columns of data in this order: Date, obsn, az, el, center freq, Tsys, Tant, vlsr, galactic latitude, galactic longitude, source, fstart, fstop, spacing, bw, fbw, nfreq, nsam, npoint, integ, sigma, bsw. The ```spectrum_parse``` script lists each frequency in the spectrum in the first column, and then the power values associated with each frequency in each subsequent columns.

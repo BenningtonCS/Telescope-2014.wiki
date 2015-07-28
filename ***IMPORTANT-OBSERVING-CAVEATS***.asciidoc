@@ -1,8 +1,12 @@
 Dickinson is surrounded by tall trees on all sides. These trees cause a large amount of noise when looking at/near the horizon with the telescope. Here is a break down of how far above the horizon you should point the telescope to avoid most of the noise *DURING THE SUMMER*. During the winter, the noise will be less severe when the trees don't have their leaves. 
 Breakdown:
+
 0 - 200 deg az -- make observations above 15 degrees el
+
 200 - 260 -- make observations above 30 degrees el
+
 260 - 290 -- make observations above 15 degrees el
+
 290 - 350 -- make observastions above 25 degrees el
 
 Happy observing!

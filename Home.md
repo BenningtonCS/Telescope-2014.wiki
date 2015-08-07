@@ -11,7 +11,7 @@ Welcome to the Telescope-2014 wiki!
 ##### Schedule
 * [Weekly Schedule](https://github.com/BenningtonCS/Telescope-2014/wiki/Work-Schedule)
 
-##### Instructions
+##### Build Instructions
 * [Installing, Compiling, and Running MIT Haystack SRT Code](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing,-Compiling,-and-Running-MIT-Haystack-SRT-Code)
 * [Installing Source on Arch](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing-Source-on-Arch)
 * [Installing Source on CentOS](https://github.com/BenningtonCS/Telescope-2014/wiki/Installing-Source-on-CentOS)

@@ -36,3 +36,5 @@ $ python spectrum_parse.py -h
 
 
 The ```meta_parse``` script lists columns of data in this order: Date, obsn, az, el, center freq, Tsys, Tant, vlsr, galactic latitude, galactic longitude, source, fstart, fstop, spacing, bw, fbw, nfreq, nsam, npoint, integ, sigma, bsw. The ```spectrum_parse``` script lists each frequency in the spectrum in the first column, and then the power values associated with each frequency in each subsequent columns.
+
+There is also a spectrum parsing program specific for parsing out rotation curve survey files. This file is called ```rot_curve_spec_parse.py```, and the usage is the same as the previous two programs. The printing of the data is a little different, however. The first column prints the frequency channels present in the spectrum like the other parser, but then prints the velocities associated with the red/blueshift of the frequencies away from the 1420.406 MHz cetner frequency in the second column. The next column is the average spectrum for glon 0, then glon 10, then glon 20, and so on until glon 90. 

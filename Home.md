@@ -38,7 +38,7 @@ Welcome to the Telescope-2014 wiki!
 * [Using and Modifying the SRTN Software](https://github.com/BenningtonCS/Telescope-2014/wiki/Using-and-Modifying-the-SRTN-Sofware)
 * [Calibrating The Telescope](https://github.com/BenningtonCS/Telescope-2014/wiki/Calibrating-the-Telescope)
 * [Writing Command Files](https://github.com/BenningtonCS/Telescope-2014/wiki/Writing-Command-Files)
-* [Parsing the Output File](https://github.com/BenningtonCS/Telescope-2014/wiki/How-to-Parse-the-SRTN-Output-File)
+* [Parsing the Output File (for gnuplot)](https://github.com/BenningtonCS/Telescope-2014/wiki/How-to-Parse-the-SRTN-Output-File-(to-a-gnuplot-usable-format))
 * [Plotting Your Parsed Data W/ Gnuplot](https://github.com/BenningtonCS/Telescope-2014/wiki/Plotting-with-Gnuplot)
 * [Observing Cassiopeia A](https://github.com/BenningtonCS/Telescope-2014/wiki/Observing-Cassiopeia-A)
 
